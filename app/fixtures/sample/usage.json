@@ -1,0 +1,312 @@
+{
+  "usage": [
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "per_round": 1.84,
+      "ci90": [
+        1.51,
+        2.17
+      ],
+      "count": 142,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "per_round": 1.32,
+      "ci90": [
+        1.08,
+        1.56
+      ],
+      "count": 102,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "per_round": 1.05,
+      "ci90": [
+        0.86,
+        1.24
+      ],
+      "count": 81,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "per_round": 0.92,
+      "ci90": [
+        0.75,
+        1.09
+      ],
+      "count": 71,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "per_round": 0.61,
+      "ci90": [
+        0.5,
+        0.72
+      ],
+      "count": 47,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "per_round": 0.14,
+      "ci90": [
+        0.11,
+        0.17
+      ],
+      "count": 11,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "per_round": 1.51,
+      "ci90": [
+        1.24,
+        1.78
+      ],
+      "count": 97,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "per_round": 1.22,
+      "ci90": [
+        1,
+        1.44
+      ],
+      "count": 78,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "per_round": 0.98,
+      "ci90": [
+        0.8,
+        1.16
+      ],
+      "count": 63,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "per_round": 0.71,
+      "ci90": [
+        0.58,
+        0.84
+      ],
+      "count": 45,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "per_round": 0.55,
+      "ci90": [
+        0.45,
+        0.65
+      ],
+      "count": 35,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "per_round": 0.17,
+      "ci90": [
+        0.14,
+        0.2
+      ],
+      "count": 11,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "per_round": 1.62,
+      "ci90": [
+        1.33,
+        1.91
+      ],
+      "count": 94,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "per_round": 1.4,
+      "ci90": [
+        1.15,
+        1.65
+      ],
+      "count": 81,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "per_round": 0.87,
+      "ci90": [
+        0.71,
+        1.03
+      ],
+      "count": 50,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "per_round": 0.66,
+      "ci90": [
+        0.54,
+        0.78
+      ],
+      "count": 38,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "per_round": 0.43,
+      "ci90": [
+        0.35,
+        0.51
+      ],
+      "count": 25,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "per_round": 0.19,
+      "ci90": [
+        0.16,
+        0.22
+      ],
+      "count": 11,
+      "low_sample": true
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "per_round": 1.2,
+      "ci90": [
+        0.98,
+        1.42
+      ],
+      "count": 49,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "per_round": 1.02,
+      "ci90": [
+        0.84,
+        1.2
+      ],
+      "count": 42,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "per_round": 0.8,
+      "ci90": [
+        0.66,
+        0.94
+      ],
+      "count": 33,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "per_round": 0.62,
+      "ci90": [
+        0.51,
+        0.73
+      ],
+      "count": 25,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "per_round": 0.39,
+      "ci90": [
+        0.32,
+        0.46
+      ],
+      "count": 16,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "per_round": 1.44,
+      "ci90": [
+        1.18,
+        1.7
+      ],
+      "count": 52,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "per_round": 1.11,
+      "ci90": [
+        0.91,
+        1.31
+      ],
+      "count": 40,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "per_round": 0.22,
+      "ci90": [
+        0.18,
+        0.26
+      ],
+      "count": 8,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "per_round": 0.83,
+      "ci90": [
+        0.68,
+        0.98
+      ],
+      "count": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "per_round": 0.5,
+      "ci90": [
+        0.41,
+        0.59
+      ],
+      "count": 18,
+      "low_sample": false
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "players": [
+    {
+      "player_key": "knee",
+      "name": "무릎",
+      "character_key": "bryan",
+      "character_name": "브라이언",
+      "order": 1,
+      "videos": 5,
+      "matches": 9,
+      "rounds": 77
+    },
+    {
+      "player_key": "lowhigh",
+      "name": "로하이",
+      "character_key": "bryan",
+      "character_name": "브라이언",
+      "order": 2,
+      "videos": 4,
+      "matches": 7,
+      "rounds": 64
+    },
+    {
+      "player_key": "mulgold",
+      "name": "물골드",
+      "character_key": "fahkumram",
+      "character_name": "파쿠람",
+      "order": 3,
+      "videos": 4,
+      "matches": 6,
+      "rounds": 58
+    },
+    {
+      "player_key": "rangchu",
+      "name": "랑추",
+      "character_key": "fahkumram",
+      "character_name": "파쿠람",
+      "order": 4,
+      "videos": 3,
+      "matches": 5,
+      "rounds": 41
+    },
+    {
+      "player_key": "arslan_ash",
+      "name": "ARSLAN ASH",
+      "character_key": "zafina",
+      "character_name": "자피나",
+      "order": 5,
+      "videos": 2,
+      "matches": 4,
+      "rounds": 36
+    }
+  ]
+}

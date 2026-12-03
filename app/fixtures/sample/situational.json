@@ -1,0 +1,5892 @@
+{
+  "rows": [
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 33,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 39,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.54,
+      "lift": 0.6,
+      "lift_ci": [
+        0.5,
+        0.8
+      ],
+      "highlight": true,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 33,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 1.71,
+      "lift": 1.9,
+      "lift_ci": [
+        0.7,
+        2.5
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 33,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "prev_self_move",
+      "bucket": "after_f3",
+      "per_min": 1.53,
+      "lift": 1.7,
+      "lift_ci": [
+        1.3,
+        2.2
+      ],
+      "highlight": true,
+      "n": 51,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 2.16,
+      "lift": 2.4,
+      "lift_ci": [
+        1.8,
+        3.1
+      ],
+      "highlight": true,
+      "n": 72,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 21,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 1.26,
+      "lift": 1.4,
+      "lift_ci": [
+        0.7,
+        1.8
+      ],
+      "highlight": false,
+      "n": 42,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 24,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 1.98,
+      "lift": 2.2,
+      "lift_ci": [
+        1.7,
+        2.8
+      ],
+      "highlight": true,
+      "n": 66,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 33,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.54,
+      "lift": 0.6,
+      "lift_ci": [
+        0.4,
+        1.3
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 39,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "prev_self_move",
+      "bucket": "after_f3",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 33,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 2.34,
+      "lift": 2.6,
+      "lift_ci": [
+        0.7,
+        3.4
+      ],
+      "highlight": false,
+      "n": 16,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 39,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 33,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 21,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 33,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 1.62,
+      "lift": 1.8,
+      "lift_ci": [
+        1.4,
+        2.3
+      ],
+      "highlight": true,
+      "n": 54,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.54,
+      "lift": 0.6,
+      "lift_ci": [
+        0.4,
+        1.3
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "prev_self_move",
+      "bucket": "after_f3",
+      "per_min": null,
+      "lift": null,
+      "lift_ci": null,
+      "highlight": false,
+      "n": 0,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 1.26,
+      "lift": 1.4,
+      "lift_ci": [
+        0.7,
+        1.8
+      ],
+      "highlight": false,
+      "n": 42,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 33,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 1.89,
+      "lift": 2.1,
+      "lift_ci": [
+        1.6,
+        2.7
+      ],
+      "highlight": true,
+      "n": 31,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.36,
+      "lift": 0.4,
+      "lift_ci": [
+        0.3,
+        0.5
+      ],
+      "highlight": true,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 1.44,
+      "lift": 1.6,
+      "lift_ci": [
+        0.7,
+        2.1
+      ],
+      "highlight": false,
+      "n": 10,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 33,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "prev_self_move",
+      "bucket": "after_f3",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 24,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 36,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 1.44,
+      "lift": 1.6,
+      "lift_ci": [
+        0.7,
+        2.1
+      ],
+      "highlight": false,
+      "n": 48,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 24,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 33,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.45,
+      "lift": 0.5,
+      "lift_ci": [
+        0.4,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 36,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 30,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 33,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "prev_self_move",
+      "bucket": "after_f3",
+      "per_min": 1.8,
+      "lift": 2,
+      "lift_ci": [
+        0.7,
+        2.6
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 27,
+      "low_sample": false
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": null,
+      "lift": null,
+      "lift_ci": null,
+      "highlight": false,
+      "n": 0,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 5,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 7,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 1.35,
+      "lift": 1.5,
+      "lift_ci": [
+        0.7,
+        2
+      ],
+      "highlight": false,
+      "n": 9,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 5,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 4,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": null,
+      "lift": null,
+      "lift_ci": null,
+      "highlight": false,
+      "n": 0,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 8,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 5,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 5,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 7,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 6,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "prev_self_move",
+      "bucket": "after_f3",
+      "per_min": null,
+      "lift": null,
+      "lift_ci": null,
+      "highlight": false,
+      "n": 0,
+      "low_sample": true
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": null,
+      "lift": null,
+      "lift_ci": null,
+      "highlight": false,
+      "n": 0,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "prev_self_move",
+      "bucket": "after_b1",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "prev_self_move",
+      "bucket": "after_b1",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 1.62,
+      "lift": 1.8,
+      "lift_ci": [
+        1.4,
+        2.3
+      ],
+      "highlight": true,
+      "n": 22,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "prev_self_move",
+      "bucket": "after_b1",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "prev_self_move",
+      "bucket": "after_b1",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "prev_self_move",
+      "bucket": "after_b1",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 2,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 2,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 4,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 2,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "prev_self_move",
+      "bucket": "after_b1",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 2,
+      "low_sample": true
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "prev_self_move",
+      "bucket": "after_b4",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "prev_self_move",
+      "bucket": "after_b4",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 1.71,
+      "lift": 1.9,
+      "lift_ci": [
+        1.4,
+        2.5
+      ],
+      "highlight": true,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "prev_self_move",
+      "bucket": "after_b4",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "prev_self_move",
+      "bucket": "after_b4",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "prev_self_move",
+      "bucket": "after_b4",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 2,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 2,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 4,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 4,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 4,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "prev_self_move",
+      "bucket": "after_b4",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 4,
+      "low_sample": true
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 4,
+      "low_sample": true
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "prev_self_move",
+      "bucket": "after_d3",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "prev_self_move",
+      "bucket": "after_d3",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "prev_self_move",
+      "bucket": "after_d3",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "prev_self_move",
+      "bucket": "after_d3",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "prev_self_move",
+      "bucket": "after_d3",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "prev_self_move",
+      "bucket": "after_df1",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 15,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "prev_self_move",
+      "bucket": "after_df1",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 4,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 2,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 4,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 2,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 4,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 2,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 0.9,
+      "lift": 1,
+      "lift_ci": [
+        0.7,
+        1.3
+      ],
+      "highlight": false,
+      "n": 3,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 4,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "prev_self_move",
+      "bucket": "after_df1",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 4,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 2,
+      "low_sample": true
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 1.44,
+      "lift": 1.6,
+      "lift_ci": [
+        1.2,
+        2.1
+      ],
+      "highlight": true,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "prev_self_move",
+      "bucket": "after_df1",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "timer",
+      "bucket": "le10",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "timer",
+      "bucket": "s11_30",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "timer",
+      "bucket": "s31_60",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "hp_diff",
+      "bucket": "behind",
+      "per_min": 0.99,
+      "lift": 1.1,
+      "lift_ci": [
+        0.7,
+        1.4
+      ],
+      "highlight": false,
+      "n": 17,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "hp_diff",
+      "bucket": "even",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "hp_diff",
+      "bucket": "ahead",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "round_score",
+      "bucket": "match_point",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "round_score",
+      "bucket": "losing",
+      "per_min": 0.72,
+      "lift": 0.8,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 12,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "round_score",
+      "bucket": "winning",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "round_phase",
+      "bucket": "start10",
+      "per_min": 1.08,
+      "lift": 1.2,
+      "lift_ci": [
+        0.7,
+        1.6
+      ],
+      "highlight": false,
+      "n": 18,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "round_phase",
+      "bucket": "mid",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "round_phase",
+      "bucket": "late",
+      "per_min": 0.63,
+      "lift": 0.7,
+      "lift_ci": [
+        0.5,
+        1.3
+      ],
+      "highlight": false,
+      "n": 11,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "prev_self_move",
+      "bucket": "after_df1",
+      "per_min": 0.81,
+      "lift": 0.9,
+      "lift_ci": [
+        0.6,
+        1.3
+      ],
+      "highlight": false,
+      "n": 14,
+      "low_sample": false
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "dimension": "prev_self_move",
+      "bucket": "after_1_2",
+      "per_min": 1.17,
+      "lift": 1.3,
+      "lift_ci": [
+        0.7,
+        1.7
+      ],
+      "highlight": false,
+      "n": 20,
+      "low_sample": false
+    }
+  ],
+  "summary": [
+    {
+      "player_key": "knee",
+      "text": "체력 30%p 이상 열세일 때 df+3을 평소의 2.1배",
+      "move_key": "df3",
+      "dimension": "hp_diff",
+      "bucket": "behind"
+    },
+    {
+      "player_key": "knee",
+      "text": "남은 시간 10초 이하에서 df+2,3을 평소의 2.4배",
+      "move_key": "df2_3",
+      "dimension": "timer",
+      "bucket": "le10"
+    },
+    {
+      "player_key": "knee",
+      "text": "라운드 시작 10초 안에 b+1을 평소의 1.8배",
+      "move_key": "b1",
+      "dimension": "round_phase",
+      "bucket": "start10"
+    }
+  ]
+}

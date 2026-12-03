@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "data_version": "v0.3",
+  "generated_at": "2026-11-20T14:02:00+09:00",
+  "is_sample": true,
+  "time_base": "source",
+  "self": {
+    "player_name": "ULSAN",
+    "character_key": "dragunov",
+    "character_name": "드라구노프"
+  },
+  "totals": {
+    "videos": 18,
+    "matches": 31,
+    "rounds": 276
+  },
+  "features": {
+    "timer": true,
+    "hp_diff": true,
+    "round_score": true,
+    "round_phase": true,
+    "prev_self_move": true,
+    "distance": false,
+    "wall": false,
+    "prev_opponent_action": false
+  },
+  "dimensions": [
+    {
+      "key": "timer",
+      "name": "남은 시간",
+      "order": 1,
+      "bucket_source": "fixed",
+      "buckets": [
+        {
+          "key": "le10",
+          "label": "10초 이하"
+        },
+        {
+          "key": "s11_30",
+          "label": "11~30초"
+        },
+        {
+          "key": "s31_60",
+          "label": "31~60초"
+        }
+      ]
+    },
+    {
+      "key": "hp_diff",
+      "name": "체력 차이",
+      "order": 2,
+      "bucket_source": "fixed",
+      "buckets": [
+        {
+          "key": "behind",
+          "label": "열세"
+        },
+        {
+          "key": "even",
+          "label": "비슷"
+        },
+        {
+          "key": "ahead",
+          "label": "우세"
+        }
+      ]
+    },
+    {
+      "key": "round_score",
+      "name": "라운드 스코어",
+      "order": 3,
+      "bucket_source": "fixed",
+      "buckets": [
+        {
+          "key": "match_point",
+          "label": "매치 포인트"
+        },
+        {
+          "key": "losing",
+          "label": "지는 중"
+        },
+        {
+          "key": "winning",
+          "label": "이기는 중"
+        }
+      ]
+    },
+    {
+      "key": "round_phase",
+      "name": "라운드 안 시점",
+      "order": 4,
+      "bucket_source": "fixed",
+      "buckets": [
+        {
+          "key": "start10",
+          "label": "시작 10초"
+        },
+        {
+          "key": "mid",
+          "label": "중반"
+        },
+        {
+          "key": "late",
+          "label": "후반"
+        }
+      ]
+    },
+    {
+      "key": "prev_self_move",
+      "name": "직전 자기 기술",
+      "order": 5,
+      "bucket_source": "per_player",
+      "buckets_by_player": {
+        "knee": [
+          {
+            "key": "after_f3",
+            "label": "f+3 뒤"
+          },
+          {
+            "key": "after_1_2",
+            "label": "1,2 뒤"
+          }
+        ],
+        "lowhigh": [
+          {
+            "key": "after_b1",
+            "label": "b+1 뒤"
+          },
+          {
+            "key": "after_1_2",
+            "label": "1,2 뒤"
+          }
+        ],
+        "mulgold": [
+          {
+            "key": "after_b4",
+            "label": "b+4 뒤"
+          },
+          {
+            "key": "after_1_2",
+            "label": "1,2 뒤"
+          }
+        ],
+        "rangchu": [
+          {
+            "key": "after_d3",
+            "label": "d+3 뒤"
+          },
+          {
+            "key": "after_1_2",
+            "label": "1,2 뒤"
+          }
+        ],
+        "arslan_ash": [
+          {
+            "key": "after_df1",
+            "label": "df+1 뒤"
+          },
+          {
+            "key": "after_1_2",
+            "label": "1,2 뒤"
+          }
+        ]
+      }
+    },
+    {
+      "key": "distance",
+      "name": "거리",
+      "order": 6,
+      "bucket_source": "fixed",
+      "buckets": [
+        {
+          "key": "close",
+          "label": "붙어 있음"
+        },
+        {
+          "key": "mid",
+          "label": "중거리"
+        },
+        {
+          "key": "far",
+          "label": "원거리"
+        }
+      ]
+    },
+    {
+      "key": "wall",
+      "name": "벽",
+      "order": 7,
+      "bucket_source": "fixed",
+      "buckets": [
+        {
+          "key": "near",
+          "label": "벽 가까이"
+        },
+        {
+          "key": "center",
+          "label": "중앙"
+        }
+      ]
+    },
+    {
+      "key": "prev_opponent_action",
+      "name": "상대 행동",
+      "order": 8,
+      "bucket_source": "fixed",
+      "buckets": [
+        {
+          "key": "after_blocked",
+          "label": "막힌 뒤"
+        },
+        {
+          "key": "after_hit",
+          "label": "맞은 뒤"
+        }
+      ]
+    }
+  ],
+  "display": {
+    "lift_steps": {
+      "hot2": 1.5,
+      "hot1": 1.2,
+      "cold1": 0.8,
+      "cold2": 0.5
+    },
+    "repeat_window_label": "5초"
+  }
+}

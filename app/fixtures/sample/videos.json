@@ -1,0 +1,166 @@
+{
+  "videos": [
+    {
+      "video_key": "v01",
+      "youtube_id": "SAMPLEvid01",
+      "youtube_offset_sec": 0,
+      "embeddable": true,
+      "event_name": "2025 대회 B 8강",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v02",
+      "youtube_id": "SAMPLEvid02",
+      "youtube_offset_sec": 0,
+      "embeddable": true,
+      "event_name": "2026 대회 C 4강",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v03",
+      "youtube_id": "SAMPLEvid03",
+      "youtube_offset_sec": 2.5,
+      "embeddable": true,
+      "event_name": "2026 대회 D 예선",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v04",
+      "youtube_id": "SAMPLEvid04",
+      "youtube_offset_sec": 0,
+      "embeddable": true,
+      "event_name": "2025 대회 A 결승",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v05",
+      "youtube_id": "SAMPLEvid05",
+      "youtube_offset_sec": 0,
+      "embeddable": true,
+      "event_name": "2025 대회 B 8강",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v06",
+      "youtube_id": "SAMPLEvid06",
+      "youtube_offset_sec": 2.5,
+      "embeddable": true,
+      "event_name": "2026 대회 C 4강",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v07",
+      "youtube_id": "SAMPLEvid07",
+      "youtube_offset_sec": 0,
+      "embeddable": false,
+      "event_name": "2026 대회 D 예선",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v08",
+      "youtube_id": "SAMPLEvid08",
+      "youtube_offset_sec": 0,
+      "embeddable": true,
+      "event_name": "2025 대회 A 결승",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v09",
+      "youtube_id": "SAMPLEvid09",
+      "youtube_offset_sec": 2.5,
+      "embeddable": true,
+      "event_name": "2025 대회 B 8강",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v10",
+      "youtube_id": "SAMPLEvid10",
+      "youtube_offset_sec": 0,
+      "embeddable": true,
+      "event_name": "2026 대회 C 4강",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v11",
+      "youtube_id": "SAMPLEvid11",
+      "youtube_offset_sec": 0,
+      "embeddable": true,
+      "event_name": "2026 대회 D 예선",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v12",
+      "youtube_id": "SAMPLEvid12",
+      "youtube_offset_sec": 2.5,
+      "embeddable": true,
+      "event_name": "2025 대회 A 결승",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v13",
+      "youtube_id": "SAMPLEvid13",
+      "youtube_offset_sec": 0,
+      "embeddable": true,
+      "event_name": "2025 대회 B 8강",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v14",
+      "youtube_id": "SAMPLEvid14",
+      "youtube_offset_sec": 0,
+      "embeddable": true,
+      "event_name": "2026 대회 C 4강",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v15",
+      "youtube_id": "SAMPLEvid15",
+      "youtube_offset_sec": 2.5,
+      "embeddable": true,
+      "event_name": "2026 대회 D 예선",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v16",
+      "youtube_id": "SAMPLEvid16",
+      "youtube_offset_sec": 0,
+      "embeddable": true,
+      "event_name": "2025 대회 A 결승",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v17",
+      "youtube_id": "SAMPLEvid17",
+      "youtube_offset_sec": 0,
+      "embeddable": true,
+      "event_name": "2025 대회 B 8강",
+      "match_label": null,
+      "game_version": "2.05"
+    },
+    {
+      "video_key": "v18",
+      "youtube_id": "SAMPLEvid18",
+      "youtube_offset_sec": 2.5,
+      "embeddable": true,
+      "event_name": "2026 대회 C 4강",
+      "match_label": null,
+      "game_version": "2.05"
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+{
+  "patterns": [
+    {
+      "player_key": "knee",
+      "move_key": "f3",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.18
+        },
+        {
+          "label": "10~20초",
+          "share": 0.21
+        },
+        {
+          "label": "20~30초",
+          "share": 0.12
+        },
+        {
+          "label": "30~40초",
+          "share": 0.12
+        },
+        {
+          "label": "40~50초",
+          "share": 0.21
+        },
+        {
+          "label": "50초~",
+          "share": 0.17
+        }
+      ],
+      "repeat_rate": 0.28,
+      "repeat_count": 40,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.28
+        },
+        {
+          "label": "10~20초",
+          "share": 0.13
+        },
+        {
+          "label": "20~30초",
+          "share": 0.1
+        },
+        {
+          "label": "30~40초",
+          "share": 0.28
+        },
+        {
+          "label": "40~50초",
+          "share": 0.06
+        },
+        {
+          "label": "50초~",
+          "share": 0.15
+        }
+      ],
+      "repeat_rate": 0.15,
+      "repeat_count": 15,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "knee",
+      "move_key": "b1",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.13
+        },
+        {
+          "label": "10~20초",
+          "share": 0.05
+        },
+        {
+          "label": "20~30초",
+          "share": 0.24
+        },
+        {
+          "label": "30~40초",
+          "share": 0.16
+        },
+        {
+          "label": "40~50초",
+          "share": 0.24
+        },
+        {
+          "label": "50초~",
+          "share": 0.18
+        }
+      ],
+      "repeat_rate": 0.23,
+      "repeat_count": 19,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "knee",
+      "move_key": "df3",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.02
+        },
+        {
+          "label": "10~20초",
+          "share": 0.28
+        },
+        {
+          "label": "20~30초",
+          "share": 0.33
+        },
+        {
+          "label": "30~40초",
+          "share": 0.16
+        },
+        {
+          "label": "40~50초",
+          "share": 0.09
+        },
+        {
+          "label": "50초~",
+          "share": 0.11
+        }
+      ],
+      "repeat_rate": 0.34,
+      "repeat_count": 24,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "knee",
+      "move_key": "d4",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.1
+        },
+        {
+          "label": "10~20초",
+          "share": 0.22
+        },
+        {
+          "label": "20~30초",
+          "share": 0.15
+        },
+        {
+          "label": "30~40초",
+          "share": 0.2
+        },
+        {
+          "label": "40~50초",
+          "share": 0.1
+        },
+        {
+          "label": "50초~",
+          "share": 0.23
+        }
+      ],
+      "repeat_rate": 0.31,
+      "repeat_count": 15,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "knee",
+      "move_key": "34",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.16
+        },
+        {
+          "label": "10~20초",
+          "share": 0.22
+        },
+        {
+          "label": "20~30초",
+          "share": 0.25
+        },
+        {
+          "label": "30~40초",
+          "share": 0.1
+        },
+        {
+          "label": "40~50초",
+          "share": 0.05
+        },
+        {
+          "label": "50초~",
+          "share": 0.22
+        }
+      ],
+      "repeat_rate": 0.18,
+      "repeat_count": 2,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.4
+        },
+        {
+          "label": "10~20초",
+          "share": 0.08
+        },
+        {
+          "label": "20~30초",
+          "share": 0.02
+        },
+        {
+          "label": "30~40초",
+          "share": 0.35
+        },
+        {
+          "label": "40~50초",
+          "share": 0.12
+        },
+        {
+          "label": "50초~",
+          "share": 0.03
+        }
+      ],
+      "repeat_rate": 0.37,
+      "repeat_count": 36,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.17
+        },
+        {
+          "label": "10~20초",
+          "share": 0.16
+        },
+        {
+          "label": "20~30초",
+          "share": 0.36
+        },
+        {
+          "label": "30~40초",
+          "share": 0.12
+        },
+        {
+          "label": "40~50초",
+          "share": 0.16
+        },
+        {
+          "label": "50초~",
+          "share": 0.04
+        }
+      ],
+      "repeat_rate": 0.29,
+      "repeat_count": 23,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.03
+        },
+        {
+          "label": "10~20초",
+          "share": 0.1
+        },
+        {
+          "label": "20~30초",
+          "share": 0.21
+        },
+        {
+          "label": "30~40초",
+          "share": 0.25
+        },
+        {
+          "label": "40~50초",
+          "share": 0.23
+        },
+        {
+          "label": "50초~",
+          "share": 0.18
+        }
+      ],
+      "repeat_rate": 0.16,
+      "repeat_count": 10,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.13
+        },
+        {
+          "label": "10~20초",
+          "share": 0.25
+        },
+        {
+          "label": "20~30초",
+          "share": 0.14
+        },
+        {
+          "label": "30~40초",
+          "share": 0.24
+        },
+        {
+          "label": "40~50초",
+          "share": 0.1
+        },
+        {
+          "label": "50초~",
+          "share": 0.13
+        }
+      ],
+      "repeat_rate": 0.19,
+      "repeat_count": 9,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.24
+        },
+        {
+          "label": "10~20초",
+          "share": 0.18
+        },
+        {
+          "label": "20~30초",
+          "share": 0.14
+        },
+        {
+          "label": "30~40초",
+          "share": 0.08
+        },
+        {
+          "label": "40~50초",
+          "share": 0.1
+        },
+        {
+          "label": "50초~",
+          "share": 0.26
+        }
+      ],
+      "repeat_rate": 0.12,
+      "repeat_count": 4,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.25
+        },
+        {
+          "label": "10~20초",
+          "share": 0.18
+        },
+        {
+          "label": "20~30초",
+          "share": 0.07
+        },
+        {
+          "label": "30~40초",
+          "share": 0.2
+        },
+        {
+          "label": "40~50초",
+          "share": 0.25
+        },
+        {
+          "label": "50초~",
+          "share": 0.05
+        }
+      ],
+      "repeat_rate": 0.26,
+      "repeat_count": 3,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.1
+        },
+        {
+          "label": "10~20초",
+          "share": 0.09
+        },
+        {
+          "label": "20~30초",
+          "share": 0.13
+        },
+        {
+          "label": "30~40초",
+          "share": 0.2
+        },
+        {
+          "label": "40~50초",
+          "share": 0.26
+        },
+        {
+          "label": "50초~",
+          "share": 0.23
+        }
+      ],
+      "repeat_rate": 0.19,
+      "repeat_count": 18,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.3
+        },
+        {
+          "label": "10~20초",
+          "share": 0.09
+        },
+        {
+          "label": "20~30초",
+          "share": 0.32
+        },
+        {
+          "label": "30~40초",
+          "share": 0.09
+        },
+        {
+          "label": "40~50초",
+          "share": 0.13
+        },
+        {
+          "label": "50초~",
+          "share": 0.06
+        }
+      ],
+      "repeat_rate": 0.4,
+      "repeat_count": 32,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.11
+        },
+        {
+          "label": "10~20초",
+          "share": 0.16
+        },
+        {
+          "label": "20~30초",
+          "share": 0.2
+        },
+        {
+          "label": "30~40초",
+          "share": 0.1
+        },
+        {
+          "label": "40~50초",
+          "share": 0.13
+        },
+        {
+          "label": "50초~",
+          "share": 0.3
+        }
+      ],
+      "repeat_rate": 0.35,
+      "repeat_count": 18,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.19
+        },
+        {
+          "label": "10~20초",
+          "share": 0.27
+        },
+        {
+          "label": "20~30초",
+          "share": 0.27
+        },
+        {
+          "label": "30~40초",
+          "share": 0.16
+        },
+        {
+          "label": "40~50초",
+          "share": 0.03
+        },
+        {
+          "label": "50초~",
+          "share": 0.08
+        }
+      ],
+      "repeat_rate": 0.21,
+      "repeat_count": 8,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.13
+        },
+        {
+          "label": "10~20초",
+          "share": 0.25
+        },
+        {
+          "label": "20~30초",
+          "share": 0.26
+        },
+        {
+          "label": "30~40초",
+          "share": 0.03
+        },
+        {
+          "label": "40~50초",
+          "share": 0.25
+        },
+        {
+          "label": "50초~",
+          "share": 0.08
+        }
+      ],
+      "repeat_rate": 0.29,
+      "repeat_count": 7,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.04
+        },
+        {
+          "label": "10~20초",
+          "share": 0.17
+        },
+        {
+          "label": "20~30초",
+          "share": 0.21
+        },
+        {
+          "label": "30~40초",
+          "share": 0.12
+        },
+        {
+          "label": "40~50초",
+          "share": 0.16
+        },
+        {
+          "label": "50초~",
+          "share": 0.3
+        }
+      ],
+      "repeat_rate": 0.4,
+      "repeat_count": 4,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.2
+        },
+        {
+          "label": "10~20초",
+          "share": 0.1
+        },
+        {
+          "label": "20~30초",
+          "share": 0.04
+        },
+        {
+          "label": "30~40초",
+          "share": 0.22
+        },
+        {
+          "label": "40~50초",
+          "share": 0.23
+        },
+        {
+          "label": "50초~",
+          "share": 0.21
+        }
+      ],
+      "repeat_rate": 0.38,
+      "repeat_count": 19,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.14
+        },
+        {
+          "label": "10~20초",
+          "share": 0.15
+        },
+        {
+          "label": "20~30초",
+          "share": 0.28
+        },
+        {
+          "label": "30~40초",
+          "share": 0.21
+        },
+        {
+          "label": "40~50초",
+          "share": 0.05
+        },
+        {
+          "label": "50초~",
+          "share": 0.17
+        }
+      ],
+      "repeat_rate": 0.39,
+      "repeat_count": 16,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.23
+        },
+        {
+          "label": "10~20초",
+          "share": 0.09
+        },
+        {
+          "label": "20~30초",
+          "share": 0.02
+        },
+        {
+          "label": "30~40초",
+          "share": 0.24
+        },
+        {
+          "label": "40~50초",
+          "share": 0.21
+        },
+        {
+          "label": "50초~",
+          "share": 0.21
+        }
+      ],
+      "repeat_rate": 0.23,
+      "repeat_count": 8,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.13
+        },
+        {
+          "label": "10~20초",
+          "share": 0.37
+        },
+        {
+          "label": "20~30초",
+          "share": 0.12
+        },
+        {
+          "label": "30~40초",
+          "share": 0.14
+        },
+        {
+          "label": "40~50초",
+          "share": 0.1
+        },
+        {
+          "label": "50초~",
+          "share": 0.15
+        }
+      ],
+      "repeat_rate": 0.18,
+      "repeat_count": 5,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.13
+        },
+        {
+          "label": "10~20초",
+          "share": 0.2
+        },
+        {
+          "label": "20~30초",
+          "share": 0.18
+        },
+        {
+          "label": "30~40초",
+          "share": 0.16
+        },
+        {
+          "label": "40~50초",
+          "share": 0.17
+        },
+        {
+          "label": "50초~",
+          "share": 0.16
+        }
+      ],
+      "repeat_rate": 0.17,
+      "repeat_count": 3,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.3
+        },
+        {
+          "label": "10~20초",
+          "share": 0.3
+        },
+        {
+          "label": "20~30초",
+          "share": 0.03
+        },
+        {
+          "label": "30~40초",
+          "share": 0.15
+        },
+        {
+          "label": "40~50초",
+          "share": 0.1
+        },
+        {
+          "label": "50초~",
+          "share": 0.12
+        }
+      ],
+      "repeat_rate": 0.28,
+      "repeat_count": 15,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.11
+        },
+        {
+          "label": "10~20초",
+          "share": 0.09
+        },
+        {
+          "label": "20~30초",
+          "share": 0.29
+        },
+        {
+          "label": "30~40초",
+          "share": 0.1
+        },
+        {
+          "label": "40~50초",
+          "share": 0.17
+        },
+        {
+          "label": "50초~",
+          "share": 0.25
+        }
+      ],
+      "repeat_rate": 0.21,
+      "repeat_count": 8,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.06
+        },
+        {
+          "label": "10~20초",
+          "share": 0.11
+        },
+        {
+          "label": "20~30초",
+          "share": 0.25
+        },
+        {
+          "label": "30~40초",
+          "share": 0.18
+        },
+        {
+          "label": "40~50초",
+          "share": 0.16
+        },
+        {
+          "label": "50초~",
+          "share": 0.25
+        }
+      ],
+      "repeat_rate": 0.25,
+      "repeat_count": 2,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.23
+        },
+        {
+          "label": "10~20초",
+          "share": 0.18
+        },
+        {
+          "label": "20~30초",
+          "share": 0.13
+        },
+        {
+          "label": "30~40초",
+          "share": 0.31
+        },
+        {
+          "label": "40~50초",
+          "share": 0.04
+        },
+        {
+          "label": "50초~",
+          "share": 0.11
+        }
+      ],
+      "repeat_rate": 0.23,
+      "repeat_count": 7,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    },
+    {
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "timing_bins": [
+        {
+          "label": "0~10초",
+          "share": 0.17
+        },
+        {
+          "label": "10~20초",
+          "share": 0.16
+        },
+        {
+          "label": "20~30초",
+          "share": 0.24
+        },
+        {
+          "label": "30~40초",
+          "share": 0.11
+        },
+        {
+          "label": "40~50초",
+          "share": 0.16
+        },
+        {
+          "label": "50초~",
+          "share": 0.17
+        }
+      ],
+      "repeat_rate": 0.36,
+      "repeat_count": 6,
+      "next_moves": [
+        {
+          "command": "1,2",
+          "share": 0.27
+        },
+        {
+          "command": "df+1",
+          "share": 0.18
+        }
+      ],
+      "summary": null
+    }
+  ]
+}

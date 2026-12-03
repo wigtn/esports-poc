@@ -1,0 +1,8 @@
+# 공개 저장소(wigtn/esports-poc)에는 앱(app/)과 README만 올린다 (2026-12-04 사용자 결정)
+.DS_Store
+/*.pdf
+/research_notes/
+/reports/
+/와이어프레임/
+/archive/
+/docs/

@@ -1,0 +1,3779 @@
+{
+  "clips": [
+    {
+      "clip_id": "c0001",
+      "video_key": "v04",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 442.4,
+      "window_end_sec": 449.4,
+      "move_start_sec": 445.4,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 14초",
+        "hp_diff": "체력 30%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0002",
+      "video_key": "v11",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 392,
+      "window_end_sec": 399,
+      "move_start_sec": 395,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 12초",
+        "hp_diff": "체력 39%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0003",
+      "video_key": "v18",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 1062.4,
+      "window_end_sec": 1069.4,
+      "move_start_sec": 1065.4,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 14초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0004",
+      "video_key": "v18",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 821.7,
+      "window_end_sec": 828.7,
+      "move_start_sec": 824.7,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 18초",
+        "hp_diff": "체력 34%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0005",
+      "video_key": "v06",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 805.8,
+      "window_end_sec": 812.8,
+      "move_start_sec": 808.8,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 24초",
+        "hp_diff": "체력 41%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0006",
+      "video_key": "v11",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 155.1,
+      "window_end_sec": 162.1,
+      "move_start_sec": 158.1,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "even",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 18초",
+        "hp_diff": "체력 비슷",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0007",
+      "video_key": "v05",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 366.9,
+      "window_end_sec": 373.9,
+      "move_start_sec": 369.9,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 6초",
+        "hp_diff": "체력 32%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0008",
+      "video_key": "v14",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 126.2,
+      "window_end_sec": 133.2,
+      "move_start_sec": 129.2,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 45초",
+        "hp_diff": "체력 47%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0009",
+      "video_key": "v17",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 1339.9,
+      "window_end_sec": 1346.9,
+      "move_start_sec": 1342.9,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 24초",
+        "hp_diff": "체력 39%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0010",
+      "video_key": "v12",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 328,
+      "window_end_sec": 335,
+      "move_start_sec": 331,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 21초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0011",
+      "video_key": "v13",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 1276.3,
+      "window_end_sec": 1283.3,
+      "move_start_sec": 1279.3,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 3초",
+        "hp_diff": "체력 38%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0012",
+      "video_key": "v17",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 1034.7,
+      "window_end_sec": 1041.7,
+      "move_start_sec": 1037.7,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 5초",
+        "hp_diff": "체력 48%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0013",
+      "video_key": "v09",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 1240,
+      "window_end_sec": 1247,
+      "move_start_sec": 1243,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 7초",
+        "hp_diff": "체력 47%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0014",
+      "video_key": "v11",
+      "player_key": "knee",
+      "move_key": "f3",
+      "window_start_sec": 343.6,
+      "window_end_sec": 350.6,
+      "move_start_sec": 346.6,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 4초",
+        "hp_diff": "체력 35%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0015",
+      "video_key": "v04",
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "window_start_sec": 1495.5,
+      "window_end_sec": 1502.5,
+      "move_start_sec": 1498.5,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 43초",
+        "hp_diff": "체력 36%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0016",
+      "video_key": "v08",
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "window_start_sec": 1517.1,
+      "window_end_sec": 1524.1,
+      "move_start_sec": 1520.1,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "mid",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 9초",
+        "hp_diff": "체력 45%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0017",
+      "video_key": "v18",
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "window_start_sec": 201.2,
+      "window_end_sec": 208.2,
+      "move_start_sec": 204.2,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 20초",
+        "hp_diff": "체력 42%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0018",
+      "video_key": "v03",
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "window_start_sec": 640.5,
+      "window_end_sec": 647.5,
+      "move_start_sec": 643.5,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 50초",
+        "hp_diff": "체력 42%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0019",
+      "video_key": "v09",
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "window_start_sec": 1138.3,
+      "window_end_sec": 1145.3,
+      "move_start_sec": 1141.3,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 46초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0020",
+      "video_key": "v08",
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "window_start_sec": 804.9,
+      "window_end_sec": 811.9,
+      "move_start_sec": 807.9,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 32초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0021",
+      "video_key": "v06",
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "window_start_sec": 43.4,
+      "window_end_sec": 50.4,
+      "move_start_sec": 46.4,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 43초",
+        "hp_diff": "체력 36%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0022",
+      "video_key": "v11",
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "window_start_sec": 982.6,
+      "window_end_sec": 989.6,
+      "move_start_sec": 985.6,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 12초",
+        "hp_diff": "체력 36%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0023",
+      "video_key": "v05",
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "window_start_sec": 289.4,
+      "window_end_sec": 296.4,
+      "move_start_sec": 292.4,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 14초",
+        "hp_diff": "체력 48%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0024",
+      "video_key": "v12",
+      "player_key": "knee",
+      "move_key": "df2_3",
+      "window_start_sec": 273,
+      "window_end_sec": 280,
+      "move_start_sec": 276,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 18초",
+        "hp_diff": "체력 37%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0025",
+      "video_key": "v07",
+      "player_key": "knee",
+      "move_key": "b1",
+      "window_start_sec": 1128.6,
+      "window_end_sec": 1135.6,
+      "move_start_sec": 1131.6,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 55초",
+        "hp_diff": "체력 32%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0026",
+      "video_key": "v16",
+      "player_key": "knee",
+      "move_key": "b1",
+      "window_start_sec": 808,
+      "window_end_sec": 815,
+      "move_start_sec": 811,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 9초",
+        "hp_diff": "체력 36%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0027",
+      "video_key": "v10",
+      "player_key": "knee",
+      "move_key": "b1",
+      "window_start_sec": 300.3,
+      "window_end_sec": 307.3,
+      "move_start_sec": 303.3,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 50초",
+        "hp_diff": "체력 41%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0028",
+      "video_key": "v08",
+      "player_key": "knee",
+      "move_key": "b1",
+      "window_start_sec": 1232.5,
+      "window_end_sec": 1239.5,
+      "move_start_sec": 1235.5,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 50초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0029",
+      "video_key": "v04",
+      "player_key": "knee",
+      "move_key": "b1",
+      "window_start_sec": 1303.2,
+      "window_end_sec": 1310.2,
+      "move_start_sec": 1306.2,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 9초",
+        "hp_diff": "체력 비슷",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0030",
+      "video_key": "v08",
+      "player_key": "knee",
+      "move_key": "b1",
+      "window_start_sec": 1251.2,
+      "window_end_sec": 1258.2,
+      "move_start_sec": 1254.2,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 15초",
+        "hp_diff": "체력 33%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0031",
+      "video_key": "v02",
+      "player_key": "knee",
+      "move_key": "b1",
+      "window_start_sec": 657.7,
+      "window_end_sec": 664.7,
+      "move_start_sec": 660.7,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 33초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0032",
+      "video_key": "v04",
+      "player_key": "knee",
+      "move_key": "b1",
+      "window_start_sec": 220.3,
+      "window_end_sec": 227.3,
+      "move_start_sec": 223.3,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 26초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0033",
+      "video_key": "v03",
+      "player_key": "knee",
+      "move_key": "df3",
+      "window_start_sec": 1390.3,
+      "window_end_sec": 1397.3,
+      "move_start_sec": 1393.3,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 45초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0034",
+      "video_key": "v01",
+      "player_key": "knee",
+      "move_key": "df3",
+      "window_start_sec": 1096.1,
+      "window_end_sec": 1103.1,
+      "move_start_sec": 1099.1,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 16초",
+        "hp_diff": "체력 34%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0035",
+      "video_key": "v15",
+      "player_key": "knee",
+      "move_key": "df3",
+      "window_start_sec": 31.7,
+      "window_end_sec": 38.7,
+      "move_start_sec": 34.7,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 5초",
+        "hp_diff": "체력 37%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0036",
+      "video_key": "v04",
+      "player_key": "knee",
+      "move_key": "df3",
+      "window_start_sec": 467.7,
+      "window_end_sec": 474.7,
+      "move_start_sec": 470.7,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 29초",
+        "hp_diff": "체력 46%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0037",
+      "video_key": "v01",
+      "player_key": "knee",
+      "move_key": "df3",
+      "window_start_sec": 552.5,
+      "window_end_sec": 559.5,
+      "move_start_sec": 555.5,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 46초",
+        "hp_diff": "체력 45%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0038",
+      "video_key": "v09",
+      "player_key": "knee",
+      "move_key": "df3",
+      "window_start_sec": 419.3,
+      "window_end_sec": 426.3,
+      "move_start_sec": 422.3,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 31초",
+        "hp_diff": "체력 비슷",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0039",
+      "video_key": "v10",
+      "player_key": "knee",
+      "move_key": "df3",
+      "window_start_sec": 259.1,
+      "window_end_sec": 266.1,
+      "move_start_sec": 262.1,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 39초",
+        "hp_diff": "체력 45%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0040",
+      "video_key": "v03",
+      "player_key": "knee",
+      "move_key": "d4",
+      "window_start_sec": 1295.5,
+      "window_end_sec": 1302.5,
+      "move_start_sec": 1298.5,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 39초",
+        "hp_diff": "체력 34%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0041",
+      "video_key": "v15",
+      "player_key": "knee",
+      "move_key": "d4",
+      "window_start_sec": 1260.8,
+      "window_end_sec": 1267.8,
+      "move_start_sec": 1263.8,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 58초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0042",
+      "video_key": "v12",
+      "player_key": "knee",
+      "move_key": "d4",
+      "window_start_sec": 131.6,
+      "window_end_sec": 138.6,
+      "move_start_sec": 134.6,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 21초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0043",
+      "video_key": "v12",
+      "player_key": "knee",
+      "move_key": "d4",
+      "window_start_sec": 348.2,
+      "window_end_sec": 355.2,
+      "move_start_sec": 351.2,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 23초",
+        "hp_diff": "체력 34%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0044",
+      "video_key": "v13",
+      "player_key": "knee",
+      "move_key": "d4",
+      "window_start_sec": 113.8,
+      "window_end_sec": 120.8,
+      "move_start_sec": 116.8,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 7초",
+        "hp_diff": "체력 35%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0045",
+      "video_key": "v06",
+      "player_key": "knee",
+      "move_key": "34",
+      "window_start_sec": 1412.6,
+      "window_end_sec": 1419.6,
+      "move_start_sec": 1415.6,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 44초",
+        "hp_diff": "체력 38%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0046",
+      "video_key": "v08",
+      "player_key": "knee",
+      "move_key": "34",
+      "window_start_sec": 1052.6,
+      "window_end_sec": 1059.6,
+      "move_start_sec": 1055.6,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_f3"
+      },
+      "context_detail": {
+        "timer": "남은 5초",
+        "hp_diff": "체력 43%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0047",
+      "video_key": "v15",
+      "player_key": "knee",
+      "move_key": "34",
+      "window_start_sec": 1062.7,
+      "window_end_sec": 1069.7,
+      "move_start_sec": 1065.7,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 3초",
+        "hp_diff": "체력 45%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0048",
+      "video_key": "v15",
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "window_start_sec": 352.8,
+      "window_end_sec": 359.8,
+      "move_start_sec": 355.8,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 19초",
+        "hp_diff": "체력 39%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0049",
+      "video_key": "v13",
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "window_start_sec": 952.8,
+      "window_end_sec": 959.8,
+      "move_start_sec": 955.8,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 49초",
+        "hp_diff": "체력 48%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0050",
+      "video_key": "v15",
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "window_start_sec": 866.8,
+      "window_end_sec": 873.8,
+      "move_start_sec": 869.8,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 27초",
+        "hp_diff": "체력 48%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0051",
+      "video_key": "v01",
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "window_start_sec": 287.7,
+      "window_end_sec": 294.7,
+      "move_start_sec": 290.7,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 47초",
+        "hp_diff": "체력 34%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0052",
+      "video_key": "v01",
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "window_start_sec": 1473.4,
+      "window_end_sec": 1480.4,
+      "move_start_sec": 1476.4,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 20초",
+        "hp_diff": "체력 36%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0053",
+      "video_key": "v11",
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "window_start_sec": 220.8,
+      "window_end_sec": 227.8,
+      "move_start_sec": 223.8,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 32초",
+        "hp_diff": "체력 43%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0054",
+      "video_key": "v12",
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "window_start_sec": 1526.4,
+      "window_end_sec": 1533.4,
+      "move_start_sec": 1529.4,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 4초",
+        "hp_diff": "체력 33%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0055",
+      "video_key": "v04",
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "window_start_sec": 643.7,
+      "window_end_sec": 650.7,
+      "move_start_sec": 646.7,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 51초",
+        "hp_diff": "체력 39%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0056",
+      "video_key": "v14",
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "window_start_sec": 323.1,
+      "window_end_sec": 330.1,
+      "move_start_sec": 326.1,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 45초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0057",
+      "video_key": "v04",
+      "player_key": "lowhigh",
+      "move_key": "b1",
+      "window_start_sec": 1093,
+      "window_end_sec": 1100,
+      "move_start_sec": 1096,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 14초",
+        "hp_diff": "체력 37%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0058",
+      "video_key": "v10",
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "window_start_sec": 703.9,
+      "window_end_sec": 710.9,
+      "move_start_sec": 706.9,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 43초",
+        "hp_diff": "체력 39%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0059",
+      "video_key": "v17",
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "window_start_sec": 559.3,
+      "window_end_sec": 566.3,
+      "move_start_sec": 562.3,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 3초",
+        "hp_diff": "체력 41%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0060",
+      "video_key": "v12",
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "window_start_sec": 679.4,
+      "window_end_sec": 686.4,
+      "move_start_sec": 682.4,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 5초",
+        "hp_diff": "체력 42%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0061",
+      "video_key": "v12",
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "window_start_sec": 1252,
+      "window_end_sec": 1259,
+      "move_start_sec": 1255,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 52초",
+        "hp_diff": "체력 32%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0062",
+      "video_key": "v14",
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "window_start_sec": 807.5,
+      "window_end_sec": 814.5,
+      "move_start_sec": 810.5,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 6초",
+        "hp_diff": "체력 31%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0063",
+      "video_key": "v02",
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "window_start_sec": 717,
+      "window_end_sec": 724,
+      "move_start_sec": 720,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 6초",
+        "hp_diff": "체력 35%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0064",
+      "video_key": "v14",
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "window_start_sec": 270.2,
+      "window_end_sec": 277.2,
+      "move_start_sec": 273.2,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 49초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0065",
+      "video_key": "v18",
+      "player_key": "lowhigh",
+      "move_key": "f4",
+      "window_start_sec": 836.3,
+      "window_end_sec": 843.3,
+      "move_start_sec": 839.3,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 3초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0066",
+      "video_key": "v07",
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "window_start_sec": 863.3,
+      "window_end_sec": 870.3,
+      "move_start_sec": 866.3,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 38초",
+        "hp_diff": "체력 37%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0067",
+      "video_key": "v12",
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "window_start_sec": 38.1,
+      "window_end_sec": 45.1,
+      "move_start_sec": 41.1,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 54초",
+        "hp_diff": "체력 40%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0068",
+      "video_key": "v09",
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "window_start_sec": 787.6,
+      "window_end_sec": 794.6,
+      "move_start_sec": 790.6,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 6초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0069",
+      "video_key": "v11",
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "window_start_sec": 487.1,
+      "window_end_sec": 494.1,
+      "move_start_sec": 490.1,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 24초",
+        "hp_diff": "체력 43%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0070",
+      "video_key": "v09",
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "window_start_sec": 369.9,
+      "window_end_sec": 376.9,
+      "move_start_sec": 372.9,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 17초",
+        "hp_diff": "체력 30%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0071",
+      "video_key": "v15",
+      "player_key": "lowhigh",
+      "move_key": "d4",
+      "window_start_sec": 658.1,
+      "window_end_sec": 665.1,
+      "move_start_sec": 661.1,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 3초",
+        "hp_diff": "체력 44%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0072",
+      "video_key": "v06",
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "window_start_sec": 877.8,
+      "window_end_sec": 884.8,
+      "move_start_sec": 880.8,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 28초",
+        "hp_diff": "체력 34%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0073",
+      "video_key": "v01",
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "window_start_sec": 754,
+      "window_end_sec": 761,
+      "move_start_sec": 757,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 43초",
+        "hp_diff": "체력 47%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0074",
+      "video_key": "v14",
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "window_start_sec": 1392.4,
+      "window_end_sec": 1399.4,
+      "move_start_sec": 1395.4,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 5초",
+        "hp_diff": "체력 33%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0075",
+      "video_key": "v09",
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "window_start_sec": 1185.6,
+      "window_end_sec": 1192.6,
+      "move_start_sec": 1188.6,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 36초",
+        "hp_diff": "체력 47%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0076",
+      "video_key": "v11",
+      "player_key": "lowhigh",
+      "move_key": "df2_3",
+      "window_start_sec": 127.5,
+      "window_end_sec": 134.5,
+      "move_start_sec": 130.5,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "even",
+        "round_score": "winning",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 23초",
+        "hp_diff": "체력 비슷",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0077",
+      "video_key": "v15",
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "window_start_sec": 918.5,
+      "window_end_sec": 925.5,
+      "move_start_sec": 921.5,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 6초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0078",
+      "video_key": "v07",
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "window_start_sec": 370.5,
+      "window_end_sec": 377.5,
+      "move_start_sec": 373.5,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 5초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0079",
+      "video_key": "v12",
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "window_start_sec": 397.3,
+      "window_end_sec": 404.3,
+      "move_start_sec": 400.3,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 28초",
+        "hp_diff": "체력 35%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0080",
+      "video_key": "v18",
+      "player_key": "lowhigh",
+      "move_key": "f3",
+      "window_start_sec": 1051.4,
+      "window_end_sec": 1058.4,
+      "move_start_sec": 1054.4,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 8초",
+        "hp_diff": "체력 34%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0081",
+      "video_key": "v02",
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "window_start_sec": 196.9,
+      "window_end_sec": 203.9,
+      "move_start_sec": 199.9,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 52초",
+        "hp_diff": "체력 48%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0082",
+      "video_key": "v03",
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "window_start_sec": 1371.3,
+      "window_end_sec": 1378.3,
+      "move_start_sec": 1374.3,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_b1"
+      },
+      "context_detail": {
+        "timer": "남은 9초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0083",
+      "video_key": "v12",
+      "player_key": "lowhigh",
+      "move_key": "34",
+      "window_start_sec": 1076.6,
+      "window_end_sec": 1083.6,
+      "move_start_sec": 1079.6,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 9초",
+        "hp_diff": "체력 41%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0084",
+      "video_key": "v11",
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "window_start_sec": 703.9,
+      "window_end_sec": 710.9,
+      "move_start_sec": 706.9,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 16초",
+        "hp_diff": "체력 46%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0085",
+      "video_key": "v10",
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "window_start_sec": 922.5,
+      "window_end_sec": 929.5,
+      "move_start_sec": 925.5,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 33초",
+        "hp_diff": "체력 33%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0086",
+      "video_key": "v10",
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "window_start_sec": 1157.1,
+      "window_end_sec": 1164.1,
+      "move_start_sec": 1160.1,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 26초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0087",
+      "video_key": "v14",
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "window_start_sec": 599.2,
+      "window_end_sec": 606.2,
+      "move_start_sec": 602.2,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 28초",
+        "hp_diff": "체력 41%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0088",
+      "video_key": "v08",
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "window_start_sec": 519.9,
+      "window_end_sec": 526.9,
+      "move_start_sec": 522.9,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 3초",
+        "hp_diff": "체력 42%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0089",
+      "video_key": "v03",
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "window_start_sec": 424.9,
+      "window_end_sec": 431.9,
+      "move_start_sec": 427.9,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 8초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0090",
+      "video_key": "v02",
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "window_start_sec": 1022.6,
+      "window_end_sec": 1029.6,
+      "move_start_sec": 1025.6,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 7초",
+        "hp_diff": "체력 34%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0091",
+      "video_key": "v16",
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "window_start_sec": 928.8,
+      "window_end_sec": 935.8,
+      "move_start_sec": 931.8,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 31초",
+        "hp_diff": "체력 39%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0092",
+      "video_key": "v13",
+      "player_key": "mulgold",
+      "move_key": "b4",
+      "window_start_sec": 1441.3,
+      "window_end_sec": 1448.3,
+      "move_start_sec": 1444.3,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 41초",
+        "hp_diff": "체력 46%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0093",
+      "video_key": "v02",
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "window_start_sec": 898.9,
+      "window_end_sec": 905.9,
+      "move_start_sec": 901.9,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 6초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0094",
+      "video_key": "v04",
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "window_start_sec": 786.6,
+      "window_end_sec": 793.6,
+      "move_start_sec": 789.6,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 3초",
+        "hp_diff": "체력 39%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0095",
+      "video_key": "v08",
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "window_start_sec": 1103,
+      "window_end_sec": 1110,
+      "move_start_sec": 1106,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 35초",
+        "hp_diff": "체력 41%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0096",
+      "video_key": "v13",
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "window_start_sec": 1076.9,
+      "window_end_sec": 1083.9,
+      "move_start_sec": 1079.9,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 11초",
+        "hp_diff": "체력 44%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0097",
+      "video_key": "v02",
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "window_start_sec": 459.9,
+      "window_end_sec": 466.9,
+      "move_start_sec": 462.9,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 36초",
+        "hp_diff": "체력 47%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0098",
+      "video_key": "v12",
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "window_start_sec": 635.9,
+      "window_end_sec": 642.9,
+      "move_start_sec": 638.9,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 28초",
+        "hp_diff": "체력 30%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0099",
+      "video_key": "v01",
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "window_start_sec": 1118.6,
+      "window_end_sec": 1125.6,
+      "move_start_sec": 1121.6,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 44초",
+        "hp_diff": "체력 30%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0100",
+      "video_key": "v02",
+      "player_key": "mulgold",
+      "move_key": "d3",
+      "window_start_sec": 1181.7,
+      "window_end_sec": 1188.7,
+      "move_start_sec": 1184.7,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 5초",
+        "hp_diff": "체력 48%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0101",
+      "video_key": "v02",
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "window_start_sec": 1123.3,
+      "window_end_sec": 1130.3,
+      "move_start_sec": 1126.3,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 6초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0102",
+      "video_key": "v17",
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "window_start_sec": 1327,
+      "window_end_sec": 1334,
+      "move_start_sec": 1330,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 41초",
+        "hp_diff": "체력 37%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0103",
+      "video_key": "v15",
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "window_start_sec": 1119.7,
+      "window_end_sec": 1126.7,
+      "move_start_sec": 1122.7,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 23초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0104",
+      "video_key": "v11",
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "window_start_sec": 1163.3,
+      "window_end_sec": 1170.3,
+      "move_start_sec": 1166.3,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 6초",
+        "hp_diff": "체력 30%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0105",
+      "video_key": "v15",
+      "player_key": "mulgold",
+      "move_key": "df3",
+      "window_start_sec": 1088,
+      "window_end_sec": 1095,
+      "move_start_sec": 1091,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 8초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0106",
+      "video_key": "v12",
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "window_start_sec": 1521.5,
+      "window_end_sec": 1528.5,
+      "move_start_sec": 1524.5,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 5초",
+        "hp_diff": "체력 38%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0107",
+      "video_key": "v13",
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "window_start_sec": 1433.3,
+      "window_end_sec": 1440.3,
+      "move_start_sec": 1436.3,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 8초",
+        "hp_diff": "체력 37%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0108",
+      "video_key": "v18",
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "window_start_sec": 1376.4,
+      "window_end_sec": 1383.4,
+      "move_start_sec": 1379.4,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 8초",
+        "hp_diff": "체력 30%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0109",
+      "video_key": "v06",
+      "player_key": "mulgold",
+      "move_key": "df2",
+      "window_start_sec": 735.7,
+      "window_end_sec": 742.7,
+      "move_start_sec": 738.7,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 56초",
+        "hp_diff": "체력 35%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0110",
+      "video_key": "v10",
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "window_start_sec": 561.6,
+      "window_end_sec": 568.6,
+      "move_start_sec": 564.6,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 9초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0111",
+      "video_key": "v10",
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "window_start_sec": 31.8,
+      "window_end_sec": 38.8,
+      "move_start_sec": 34.8,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 58초",
+        "hp_diff": "체력 37%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0112",
+      "video_key": "v07",
+      "player_key": "mulgold",
+      "move_key": "f2_1",
+      "window_start_sec": 859.2,
+      "window_end_sec": 866.2,
+      "move_start_sec": 862.2,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 4초",
+        "hp_diff": "체력 30%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0113",
+      "video_key": "v01",
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "window_start_sec": 721.2,
+      "window_end_sec": 728.2,
+      "move_start_sec": 724.2,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_b4"
+      },
+      "context_detail": {
+        "timer": "남은 33초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0114",
+      "video_key": "v03",
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "window_start_sec": 1010.3,
+      "window_end_sec": 1017.3,
+      "move_start_sec": 1013.3,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 58초",
+        "hp_diff": "체력 35%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0115",
+      "video_key": "v02",
+      "player_key": "mulgold",
+      "move_key": "b3",
+      "window_start_sec": 302.1,
+      "window_end_sec": 309.1,
+      "move_start_sec": 305.1,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 8초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0116",
+      "video_key": "v17",
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "window_start_sec": 828.1,
+      "window_end_sec": 835.1,
+      "move_start_sec": 831.1,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 29초",
+        "hp_diff": "체력 41%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0117",
+      "video_key": "v17",
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "window_start_sec": 1149.1,
+      "window_end_sec": 1156.1,
+      "move_start_sec": 1152.1,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "winning",
+        "round_phase": "mid",
+        "prev_self_move": "after_d3"
+      },
+      "context_detail": {
+        "timer": "남은 39초",
+        "hp_diff": "체력 비슷",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0118",
+      "video_key": "v11",
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "window_start_sec": 1417.4,
+      "window_end_sec": 1424.4,
+      "move_start_sec": 1420.4,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_d3"
+      },
+      "context_detail": {
+        "timer": "남은 53초",
+        "hp_diff": "체력 46%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0119",
+      "video_key": "v12",
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "window_start_sec": 68.6,
+      "window_end_sec": 75.6,
+      "move_start_sec": 71.6,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_d3"
+      },
+      "context_detail": {
+        "timer": "남은 46초",
+        "hp_diff": "체력 47%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0120",
+      "video_key": "v14",
+      "player_key": "rangchu",
+      "move_key": "d3",
+      "window_start_sec": 1138.9,
+      "window_end_sec": 1145.9,
+      "move_start_sec": 1141.9,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 8초",
+        "hp_diff": "체력 46%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0121",
+      "video_key": "v04",
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "window_start_sec": 195.8,
+      "window_end_sec": 202.8,
+      "move_start_sec": 198.8,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_d3"
+      },
+      "context_detail": {
+        "timer": "남은 12초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0122",
+      "video_key": "v02",
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "window_start_sec": 627.3,
+      "window_end_sec": 634.3,
+      "move_start_sec": 630.3,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "mid",
+        "prev_self_move": "after_d3"
+      },
+      "context_detail": {
+        "timer": "남은 7초",
+        "hp_diff": "체력 44%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0123",
+      "video_key": "v06",
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "window_start_sec": 1118.7,
+      "window_end_sec": 1125.7,
+      "move_start_sec": 1121.7,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_d3"
+      },
+      "context_detail": {
+        "timer": "남은 13초",
+        "hp_diff": "체력 39%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0124",
+      "video_key": "v01",
+      "player_key": "rangchu",
+      "move_key": "df2",
+      "window_start_sec": 1098.2,
+      "window_end_sec": 1105.2,
+      "move_start_sec": 1101.2,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "match_point",
+        "round_phase": "mid",
+        "prev_self_move": "after_d3"
+      },
+      "context_detail": {
+        "timer": "남은 50초",
+        "hp_diff": "체력 비슷",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0125",
+      "video_key": "v05",
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "window_start_sec": 1443.9,
+      "window_end_sec": 1450.9,
+      "move_start_sec": 1446.9,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 4초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0126",
+      "video_key": "v10",
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "window_start_sec": 1085.5,
+      "window_end_sec": 1092.5,
+      "move_start_sec": 1088.5,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 5초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0127",
+      "video_key": "v10",
+      "player_key": "rangchu",
+      "move_key": "b4",
+      "window_start_sec": 1525.1,
+      "window_end_sec": 1532.1,
+      "move_start_sec": 1528.1,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "mid",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 14초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0128",
+      "video_key": "v13",
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "window_start_sec": 1289.4,
+      "window_end_sec": 1296.4,
+      "move_start_sec": 1292.4,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 6초",
+        "hp_diff": "체력 34%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0129",
+      "video_key": "v07",
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "window_start_sec": 444.1,
+      "window_end_sec": 451.1,
+      "move_start_sec": 447.1,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "ahead",
+        "round_score": "winning",
+        "round_phase": "mid",
+        "prev_self_move": "after_d3"
+      },
+      "context_detail": {
+        "timer": "남은 24초",
+        "hp_diff": "체력 38%p 우세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0130",
+      "video_key": "v10",
+      "player_key": "rangchu",
+      "move_key": "df3",
+      "window_start_sec": 98.7,
+      "window_end_sec": 105.7,
+      "move_start_sec": 101.7,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 18초",
+        "hp_diff": "체력 30%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0131",
+      "video_key": "v12",
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "window_start_sec": 1063.7,
+      "window_end_sec": 1070.7,
+      "move_start_sec": 1066.7,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_d3"
+      },
+      "context_detail": {
+        "timer": "남은 39초",
+        "hp_diff": "체력 42%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0132",
+      "video_key": "v02",
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "window_start_sec": 1093,
+      "window_end_sec": 1100,
+      "move_start_sec": 1096,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 28초",
+        "hp_diff": "체력 46%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0133",
+      "video_key": "v15",
+      "player_key": "rangchu",
+      "move_key": "f2_1",
+      "window_start_sec": 1160.1,
+      "window_end_sec": 1167.1,
+      "move_start_sec": 1163.1,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 40초",
+        "hp_diff": "체력 33%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0134",
+      "video_key": "v09",
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "window_start_sec": 1418.7,
+      "window_end_sec": 1425.7,
+      "move_start_sec": 1421.7,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 7초",
+        "hp_diff": "체력 41%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0135",
+      "video_key": "v04",
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "window_start_sec": 1020.2,
+      "window_end_sec": 1027.2,
+      "move_start_sec": 1023.2,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 5초",
+        "hp_diff": "체력 31%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0136",
+      "video_key": "v10",
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "window_start_sec": 746.9,
+      "window_end_sec": 753.9,
+      "move_start_sec": 749.9,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_df1"
+      },
+      "context_detail": {
+        "timer": "남은 50초",
+        "hp_diff": "체력 43%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0137",
+      "video_key": "v09",
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "window_start_sec": 873.8,
+      "window_end_sec": 880.8,
+      "move_start_sec": 876.8,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_df1"
+      },
+      "context_detail": {
+        "timer": "남은 55초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0138",
+      "video_key": "v03",
+      "player_key": "arslan_ash",
+      "move_key": "df1",
+      "window_start_sec": 770.4,
+      "window_end_sec": 777.4,
+      "move_start_sec": 773.4,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_df1"
+      },
+      "context_detail": {
+        "timer": "남은 57초",
+        "hp_diff": "체력 38%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0139",
+      "video_key": "v07",
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "window_start_sec": 1475.8,
+      "window_end_sec": 1482.8,
+      "move_start_sec": 1478.8,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 4초",
+        "hp_diff": "체력 39%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0140",
+      "video_key": "v07",
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "window_start_sec": 1141.8,
+      "window_end_sec": 1148.8,
+      "move_start_sec": 1144.8,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_df1"
+      },
+      "context_detail": {
+        "timer": "남은 50초",
+        "hp_diff": "체력 33%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0141",
+      "video_key": "v09",
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "window_start_sec": 622.2,
+      "window_end_sec": 629.2,
+      "move_start_sec": 625.2,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 23초",
+        "hp_diff": "체력 49%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0142",
+      "video_key": "v16",
+      "player_key": "arslan_ash",
+      "move_key": "b1",
+      "window_start_sec": 213.5,
+      "window_end_sec": 220.5,
+      "move_start_sec": 216.5,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 20초",
+        "hp_diff": "체력 35%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0143",
+      "video_key": "v01",
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "window_start_sec": 136.2,
+      "window_end_sec": 143.2,
+      "move_start_sec": 139.2,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "le10",
+        "hp_diff": "behind",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 7초",
+        "hp_diff": "체력 35%p 열세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "1라운드"
+    },
+    {
+      "clip_id": "c0144",
+      "video_key": "v17",
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "window_start_sec": 985.8,
+      "window_end_sec": 992.8,
+      "move_start_sec": 988.8,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "even",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 19초",
+        "hp_diff": "체력 비슷",
+        "round_score": "1 : 0"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0145",
+      "video_key": "v04",
+      "player_key": "arslan_ash",
+      "move_key": "34",
+      "window_start_sec": 1084,
+      "window_end_sec": 1091,
+      "move_start_sec": 1087,
+      "reviewed": true,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "ahead",
+        "round_score": "match_point",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 12초",
+        "hp_diff": "체력 46%p 우세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0146",
+      "video_key": "v04",
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "window_start_sec": 614.4,
+      "window_end_sec": 621.4,
+      "move_start_sec": 617.4,
+      "reviewed": false,
+      "result": "counter",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "even",
+        "round_score": "losing",
+        "round_phase": "start10",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 12초",
+        "hp_diff": "체력 비슷",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0147",
+      "video_key": "v17",
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "window_start_sec": 1344.2,
+      "window_end_sec": 1351.2,
+      "move_start_sec": 1347.2,
+      "reviewed": true,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "match_point",
+        "round_phase": "late",
+        "prev_self_move": "after_df1"
+      },
+      "context_detail": {
+        "timer": "남은 48초",
+        "hp_diff": "체력 32%p 열세",
+        "round_score": "2 : 2"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0148",
+      "video_key": "v12",
+      "player_key": "arslan_ash",
+      "move_key": "d3",
+      "window_start_sec": 377.1,
+      "window_end_sec": 384.1,
+      "move_start_sec": 380.1,
+      "reviewed": false,
+      "result": "block",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "ahead",
+        "round_score": "losing",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 44초",
+        "hp_diff": "체력 34%p 우세",
+        "round_score": "0 : 1"
+      },
+      "round_label": "2라운드"
+    },
+    {
+      "clip_id": "c0149",
+      "video_key": "v10",
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "window_start_sec": 1380.6,
+      "window_end_sec": 1387.6,
+      "move_start_sec": 1383.6,
+      "reviewed": true,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "even",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 58초",
+        "hp_diff": "체력 비슷",
+        "round_score": "1 : 0"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0150",
+      "video_key": "v13",
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "window_start_sec": 1222.9,
+      "window_end_sec": 1229.9,
+      "move_start_sec": 1225.9,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s11_30",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_df1"
+      },
+      "context_detail": {
+        "timer": "남은 15초",
+        "hp_diff": "체력 42%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "3라운드"
+    },
+    {
+      "clip_id": "c0151",
+      "video_key": "v11",
+      "player_key": "arslan_ash",
+      "move_key": "f4",
+      "window_start_sec": 1265.8,
+      "window_end_sec": 1272.8,
+      "move_start_sec": 1268.8,
+      "reviewed": false,
+      "result": "hit",
+      "next_move_key": null,
+      "context": {
+        "timer": "s31_60",
+        "hp_diff": "behind",
+        "round_score": "winning",
+        "round_phase": "late",
+        "prev_self_move": "after_1_2"
+      },
+      "context_detail": {
+        "timer": "남은 54초",
+        "hp_diff": "체력 35%p 열세",
+        "round_score": "1 : 0"
+      },
+      "round_label": "1라운드"
+    }
+  ]
+}
