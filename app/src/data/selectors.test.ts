@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { FILE_NAMES } from "./schema";
 import { validateFiles } from "./validate";
-import { clipPlayback, selectHomeSummary, selectLiftStep } from "./selectors";
+import { clipPlayback, selectHomeSummary, selectLiftStep, selectSituationCards } from "./selectors";
 
 const DIR = join(import.meta.dirname, "..", "..", "fixtures", "sample");
 const raw = () => Object.fromEntries(FILE_NAMES.map((n) => [n, JSON.parse(readFileSync(join(DIR, n), "utf8"))])) as any;
@@ -63,5 +63,40 @@ describe("색 단계", () => {
   it("경계값을 데이터에서 읽는다", () => {
     expect([2.1, 1.3, 1.0, 0.7, 0.4].map((x) => selectLiftStep(x, s))).toEqual([2, 1, 0, -1, -2]);
     expect(selectLiftStep(1.3, { ...s, hot2: 1.25 })).toBe(2);
+  });
+});
+
+describe("상황 카드", () => {
+  it("더 자주/덜은 믿을 만한 차이만, 배수가 큰 순(0.5배와 2배를 같은 크기로)", () => {
+    const d = data();
+    const { more, less } = selectSituationCards(d, "knee");
+    expect(more.length).toBeGreaterThan(0);
+    for (const c of [...more, ...less]) expect(c.row.highlight).toBe(true);
+    for (const c of more) expect(c.row.lift).toBeGreaterThan(1);
+    for (const c of less) expect(c.row.lift).toBeLessThan(1);
+    const size = (l: number) => Math.abs(Math.log(l));
+    for (let i = 1; i < more.length; i++) expect(size(more[i - 1].row.lift)).toBeGreaterThanOrEqual(size(more[i].row.lift));
+  });
+  it("준비 중 차원은 카드에 나오지 않는다", () => {
+    const d = data();
+    const off = d.meta.dimensions.filter((x) => d.meta.features[x.key] !== true).map((x) => x.key);
+    const { more, less, unsure } = selectSituationCards(d, "knee");
+    for (const c of [...more, ...less, ...unsure]) expect(off).not.toContain(c.row.dimension);
+  });
+  it("참고 목록은 확실하지 않고 표본이 충분한 칸만, 개수 제한", () => {
+    const d = data();
+    const { unsure } = selectSituationCards(d, "knee", 3);
+    expect(unsure.length).toBeLessThanOrEqual(3);
+    for (const c of unsure) {
+      expect(c.row.highlight).toBe(false);
+      expect(c.row.low_sample).toBe(false);
+      expect(selectLiftStep(c.row.lift, d.meta.display.lift_steps)).not.toBe(0);
+    }
+  });
+  it("평소 분당 사용 = 이 상황 per_min ÷ 배수, 이름은 데이터에서", () => {
+    const d = data();
+    const c = selectSituationCards(d, "knee").more[0];
+    expect(c.basePerMin).toBeCloseTo(c.row.per_min! / c.row.lift);
+    expect(c.command).toBe(d.moves.find((m) => m.player_key === "knee" && m.move_key === c.row.move_key)!.command);
   });
 });
