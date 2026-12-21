@@ -140,7 +140,8 @@ export function selectHomeSummary(d: AnalysisData) {
         count: u.count,
         lowSample: u.low_sample,
       }));
-      const topRow = selectTopSituations(d, p.player_key)[0];
+      // 홈의 "더 자주 쓰는 상황"은 평소보다 늘어난 행(lift > 1)만 고른다
+      const topRow = selectTopSituations(d, p.player_key).find((r) => (r.lift ?? 0) > 1);
       const topSituation = topRow
         ? (() => {
             const { dimName, bucketLabel: bl } = bucketLabel(d, topRow.dimension, topRow.bucket, p.player_key);

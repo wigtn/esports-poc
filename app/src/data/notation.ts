@@ -11,6 +11,14 @@ export type Piece =
 
 const DIRS = new Set(["f", "b", "u", "d", "df", "db", "uf", "ub"]);
 
+/**
+ * 대체 입력 나누기: "u+4 / uf+4", "u+4 or uf+4" → ["u+4", "uf+4"].
+ * 공백으로 둘러싼 / 또는 or만 구분자로 본다("d/f" 같은 붙은 표기는 그대로 둔다).
+ */
+export function splitAlternatives(command: string): string[] {
+  return command.split(/\s+(?:\/|or)\s+/i).map((s) => s.trim()).filter(Boolean);
+}
+
 export function parseCommand(command: string): Piece[] {
   const out: Piece[] = [];
   const steps = command.replace(/\s+/g, "").split(",").filter(Boolean);

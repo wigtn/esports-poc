@@ -19,12 +19,13 @@
 - 벽은 리플레이에 벽 위치가 없어 제공하지 않는다. 상대 행동(막힌 뒤·맞은 뒤)은 추정 정의라 이번에는 뺀다.
 """
 import argparse
-import bisect
 import glob
+import hashlib
 import json
 import math
 import os
 import random
+import subprocess
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 
@@ -48,16 +49,64 @@ PLAYERS = [
 ]
 TARGET = "lowhigh"
 
-# 같은 기술로 묶는 커맨드 (파일의 주축 기술표: "u4 or uf4")
+# 같은 기술로 묶는 커맨드 (파일의 주축 기술표: "u4 or uf4").
+# 표기는 앱의 커맨드 그림이 대체 입력으로 읽는 " / " 구분을 쓴다
 MERGE = {"uf+4": "u+4"}
 COMMAND_LABEL = {"u+4": "u+4 / uf+4"}
 
 LEVEL = {"상": "상단", "중": "중단", "하": "하단"}
 
+_KEYS: dict = {}  # 커맨드 → 키. 서로 다른 커맨드가 같은 키를 받지 않게 한다
+
 
 def key_of(cmd: str) -> str:
-    k = cmd.lower().replace("+", "").replace(",", "_").replace(" ", "").replace("/", "_")
+    """커맨드 → 키. 대문자 방향(누르고 있기)은 'h'를 붙여 소문자와 구분한다 (f+4 → f4, F+4 → fh4)"""
+    if cmd in _KEYS:
+        return _KEYS[cmd]
+    out = []
+    for ch in cmd.replace(" ", ""):
+        if ch.isalpha() and ch.isupper():
+            out.append(ch.lower() + "h")
+        elif ch == "+":
+            continue
+        elif ch in ",/":
+            out.append("_")
+        else:
+            out.append(ch.lower())
+    base = "".join(out).strip("_") or "move"
+    k, n = base, 2
+    while k in _KEYS.values():
+        k, n = f"{base}-{n}", n + 1
+    _KEYS[cmd] = k
     return k
+
+
+def same_direction(lift, la, lb):
+    """앞·뒤 절반 경기의 배수가 전체와 같은 방향인지. 증가는 둘 다 1 초과, 감소는 둘 다 1 미만일 때만 인정한다"""
+    if la is None or lb is None or lift == 1:
+        return False
+    if lift > 1:
+        return la > 1 and lb > 1
+    return la < 1 and lb < 1
+
+
+def sha256_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def git_revision():
+    """스크립트가 있는 저장소의 커밋. 커밋 안 된 변경이 있으면 '-dirty'를 붙인다"""
+    here = os.path.dirname(os.path.abspath(__file__))
+    try:
+        rev = subprocess.run(["git", "rev-parse", "HEAD"], cwd=here, capture_output=True, text=True, check=True).stdout.strip()
+        dirty = subprocess.run(["git", "status", "--porcelain", "--", "."], cwd=here, capture_output=True, text=True).stdout.strip()
+        return rev + ("-dirty" if dirty else "")
+    except (OSError, subprocess.CalledProcessError):
+        return None
 
 
 def load(f):
@@ -102,7 +151,8 @@ def main():
     ap.add_argument("--replays", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--frames", default=None)
-    ap.add_argument("--version", default="0.1-replay")
+    ap.add_argument("--version", default="0.1-replay", help="데이터 버전. 다시 변환해 올릴 때는 새 값을 준다 (같은 버전은 업로드가 거부된다)")
+    ap.add_argument("--summary", default=None, help="변환 요약 JSON 경로 (기본: <출력 폴더>.summary.json)")
     a = ap.parse_args()
 
     games = []
@@ -177,11 +227,13 @@ def main():
             for m in md.get(r["irony_row"], []):
                 last_move, last_row = m, r["irony_row"]
 
+    # 거리: 위치 값이 있는 프레임으로 3등분. 위치 값이 하나도 없으면 거리만 제공하지 않는다
     ds = sorted(f["dist"] for f in frames if f["dist"] is not None)
-    q1, q2 = ds[len(ds) // 3], ds[2 * len(ds) // 3]
+    has_distance = len(ds) >= 3
+    q1, q2 = (ds[len(ds) // 3], ds[2 * len(ds) // 3]) if has_distance else (None, None)
     for f in frames:
         d = f["dist"]
-        f["distance"] = None if d is None else ("close" if d < q1 else "mid" if d < q2 else "far")
+        f["distance"] = None if (d is None or not has_distance) else ("close" if d < q1 else "mid" if d < q2 else "far")
 
     counts = Counter(m for _, m, _ in events)
     moves_sorted = [m for m, _ in counts.most_common()]
@@ -266,7 +318,7 @@ def main():
         return tot, exp, n_by, k_by
 
     rows = []
-    for dim in ["timer", "hp_diff", "round_score", "round_phase", "prev_self_move", "distance"]:
+    for dim in ["timer", "hp_diff", "round_score", "round_phase", "prev_self_move"] + (["distance"] if has_distance else []):
         tot, exp, n_by, k_by = calc(dim, "all")
         totA, expA, nA, kA = calc(dim, "A")
         totB, expB, nB, kB = calc(dim, "B")
@@ -288,7 +340,7 @@ def main():
                     return (kh[(m, b)] / nh[m]) / (exph[b] / toth)
 
                 la, lb = half_lift(nA, kA, expA, totA), half_lift(nB, kB, expB, totB)
-                stable = la is not None and lb is not None and (la > 1) == (lift > 1) and (lb > 1) == (lift > 1)
+                stable = same_direction(lift, la, lb)
                 rows.append(dict(
                     player_key=TARGET, move_key=key_of(m), dimension=dim, bucket=b,
                     per_min=round(k / (eb / FPS / 60), 3), lift=round(lift, 3), lift_ci=[round(lo / e, 3), round(hi / e, 3)],
@@ -325,7 +377,7 @@ def main():
         is_sample=False, notice=f"엔지니어 확인 전 · 로하이 리플레이 {ng}경기에서 직접 계산한 값입니다",
         time_base="source", self=dict(player_name="ULSAN", character_key="dragunov", character_name="드라구노프"),
         totals=dict(videos=0, matches=ng, rounds=rounds_total),
-        features=dict(timer=True, hp_diff=True, round_score=True, round_phase=True, prev_self_move=True, distance=True, wall=False, prev_opponent_action=False),
+        features=dict(timer=True, hp_diff=True, round_score=True, round_phase=True, prev_self_move=True, distance=has_distance, wall=False, prev_opponent_action=False),
         dimensions=dimensions,
         display=dict(lift_steps=dict(hot2=1.5, hot1=1.2, cold1=0.8, cold2=0.5), repeat_window_label="5초"),
     )
@@ -341,12 +393,36 @@ def main():
         "moves.json": dict(moves=moves), "usage.json": dict(usage=usage), "patterns.json": dict(patterns=patterns),
         "situational.json": dict(rows=rows, summary=summary),
     }
+    out_hash = {}
     for n, body in files.items():
-        with open(os.path.join(a.out, n), "w", encoding="utf-8") as fh:
+        p = os.path.join(a.out, n)
+        with open(p, "w", encoding="utf-8") as fh:
             json.dump(body, fh, ensure_ascii=False, indent=1)
+        out_hash[n] = sha256_file(p)
     hl = sum(r["highlight"] for r in rows)
     low = sum(r["low_sample"] for r in rows)
-    print(f"경기 {ng} · 라운드 {rounds_total} · 주축 기술 {sum(counts.values())}회 · 기술 {len(moves)}개 · 상황 칸 {len(rows)}(표본 적음 {low}, 믿을 만한 차이 {hl}) · 거리 구분 {q1:.1f}/{q2:.1f}")
+
+    # 변환 요약: 어떤 코드·입력·설정으로 만들었는지. 업로드 폴더와 섞이지 않게 옆에 둔다 (원자료 내용은 넣지 않는다)
+    inputs = sorted(glob.glob(os.path.join(a.replays, "*.xlsx")))
+    in_hashes = [sha256_file(f) for f in inputs]
+    summary_doc = dict(
+        script=dict(path="app/scripts/replay_to_app.py", git_revision=git_revision(), sha256=sha256_file(__file__)),
+        input=dict(files=len(inputs), combined_sha256=hashlib.sha256("".join(sorted(in_hashes)).encode()).hexdigest(),
+                   first_game=games[0][0] if games else None, last_game=games[-1][0] if games else None,
+                   frames_table_sha256=sha256_file(a.frames) if a.frames else None),
+        settings=dict(data_version=a.version, target=TARGET, fps=FPS, prev_window_frames=PREV_WIN, next_window_frames=NEXT_WIN,
+                      repeat_window_frames=REPEAT_WIN, ci_z=Z90, bootstrap=1000, bootstrap_seed=0, hp_band_pct=30,
+                      distance_cut=[round(q1, 1), round(q2, 1)] if has_distance else None),
+        result=dict(matches=ng, rounds=rounds_total, core_move_uses=sum(counts.values()), moves=len(moves),
+                    situational_rows=len(rows), low_sample_rows=low, highlight_rows=hl, features=meta["features"]),
+        output_sha256=out_hash,
+    )
+    summary_path = a.summary or os.path.normpath(a.out) + ".summary.json"
+    with open(summary_path, "w", encoding="utf-8") as fh:
+        json.dump(summary_doc, fh, ensure_ascii=False, indent=1)
+    dist = f"{q1:.1f}/{q2:.1f}" if has_distance else "없음"
+    print(f"경기 {ng} · 라운드 {rounds_total} · 주축 기술 {sum(counts.values())}회 · 기술 {len(moves)}개 · 상황 칸 {len(rows)}(표본 적음 {low}, 믿을 만한 차이 {hl}) · 거리 구분 {dist}")
+    print(f"변환 요약: {summary_path}")
 
 
 if __name__ == "__main__":

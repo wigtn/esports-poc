@@ -155,3 +155,15 @@ describe.skipIf(!process.env.REAL_DATA_DIR)("변환한 실제 데이터", () => 
     expect(v.ok).toBe(true);
   });
 });
+
+describe("홈의 더 자주 쓰는 상황", () => {
+  it("감소 강조 행(0.7배)만 있으면 고르지 않는다", () => {
+    const r = raw();
+    const pk = r["players.json"].players[0].player_key;
+    r["situational.json"].rows = r["situational.json"].rows
+      .filter((x: any) => x.player_key !== pk)
+      .concat([{ player_key: pk, move_key: r["moves.json"].moves.find((m: any) => m.player_key === pk).move_key, dimension: "timer", bucket: "le10", per_min: 0.5, lift: 0.7, lift_ci: [0.5, 0.9], highlight: true, n: 20, low_sample: false }]);
+    const row = selectHomeSummary(data(r)).rows.find((x) => x.player.player_key === pk)!;
+    expect(row.topSituation).toBeNull();
+  });
+});
