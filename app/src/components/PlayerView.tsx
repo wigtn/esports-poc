@@ -12,6 +12,7 @@ import { useSession } from "./MeProvider";
 import type { AnalysisData } from "@/data/schema";
 import { counterConflict, extraTags, guardKind, punishLine, showFrame, showStartup, stepHint } from "@/data/frames";
 import {
+  hasMoveDetail,
   RESULT_LABEL,
   bucketLabel,
   bucketsFor,
@@ -50,7 +51,7 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
   const [filter, setFilter] = useState<ClipFilter>(emptyFilter);
 
   // 주소 상태: ?move=&clip=. 없거나 틀린 값은 조용히 1위 기술로
-  const moveKey = rank.some((r) => r.usage.move_key === q.get("move")) ? (q.get("move") as string) : rank[0]?.usage.move_key;
+  const moveKey = q.get("move") && hasMoveDetail(data, playerKey, q.get("move")!) ? (q.get("move") as string) : rank[0]?.usage.move_key;
   const clips = useMemo(() => (moveKey ? selectClips(data, playerKey, moveKey, filter) : []), [data, playerKey, moveKey, filter]);
   const clipId = clips.some((c) => c.clip_id === q.get("clip")) ? q.get("clip") : clips[0]?.clip_id;
   const clipIdx = clips.findIndex((c) => c.clip_id === clipId);

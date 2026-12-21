@@ -17,6 +17,7 @@ import {
   fmtClock,
   moveOf,
   selectClipContext,
+  hasMoveDetail,
   selectDataStatus,
   selectDimensions,
   selectLiftStep,
@@ -119,13 +120,14 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
 
   // 카드: 믿을 만한 차이만 문장으로(더 자주 / 덜), 아래에 확실하지 않은 것 참고 목록
   const cards = useMemo(() => selectSituationCards(data, playerKey), [data, playerKey]);
-  // 전체 표 펼침은 장면 선택과 따로 기억한다: 카드에 없는 칸을 고르거나 ?focus=로 들어오면 펼치고, 판을 닫아도 접지 않는다
-  const focusKey = q.get("focus");
-  const needTable = !!focusKey || !!(pick && !isCurCard(cards, pick));
-  const [tableOpen, setTableOpen] = useState(needTable);
+  // 전체 표 펼침은 장면 선택과 따로 기억한다
+  // - 처음 들어올 때 ?focus=(기술별 화면에서 넘어옴)나 카드에 없는 칸이 주소에 있으면 펼친 채 시작
+  // - 들어온 뒤에는 카드에 없는 칸을 고를 때만 펼친다. 판을 닫으며 붙는 ?focus=로는 펼치지 않고, 접지도 않는다
+  const pickOffCard = !!(pick && !isCurCard(cards, pick));
+  const [tableOpen, setTableOpen] = useState(() => !!q.get("focus") || pickOffCard);
   useEffect(() => {
-    if (needTable) setTableOpen(true);
-  }, [needTable, focusKey, pick?.move, pick?.dim, pick?.bucket]);
+    if (pickOffCard) setTableOpen(true);
+  }, [pickOffCard, pick?.move, pick?.dim, pick?.bucket]);
 
   // 판을 연 칸: 닫으면 초점을 그 칸으로 돌려준다(키보드로 표를 이어서 볼 수 있게)
   const opener = useRef<HTMLElement | null>(null);
@@ -316,7 +318,9 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
                 <p>{pickLabel?.dimName} {pickLabel?.bucketLabel} · 장면 <span className="num">{scenes.length}</span>개</p>
               </div>
               {pickMove && <AnswerStrip data={data} move={pickMove} />}
-              <Link className="linkbtn sp-more" href={`/players/${playerKey}?move=${encodeURIComponent(pick.move)}`}>이 기술 자세히 보기</Link>
+              {hasMoveDetail(data, playerKey, pick.move) && (
+                <Link className="linkbtn sp-more" href={`/players/${playerKey}?move=${encodeURIComponent(pick.move)}`}>이 기술 자세히 보기</Link>
+              )}
               {scene ? (
                 <>
                   <div className="sp-vid">

@@ -200,6 +200,10 @@ export function clipPlayback(d: AnalysisData, clip: AnalysisData["clips"][number
   };
 }
 
+/** 기술별 분석 화면(/players/[선수]?move=)이 그 기술을 열 수 있는지. 사용 순위에 있는 기술만 연다 */
+export const hasMoveDetail = (d: AnalysisData, playerKey: string, moveKey: string) =>
+  d.usage.some((u) => u.player_key === playerKey && u.move_key === moveKey);
+
 /** 순위 목록 줄 (FR-002) */
 export function selectMoveRank(d: AnalysisData, playerKey: string) {
   return selectUsageRanked(d, playerKey).map((u, i) => {

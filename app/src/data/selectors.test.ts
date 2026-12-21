@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { FILE_NAMES } from "./schema";
 import { validateFiles } from "./validate";
-import { clipPlayback, selectHomeSummary, selectLiftStep, selectSituationCards } from "./selectors";
+import { clipPlayback, selectHomeSummary, hasMoveDetail, selectLiftStep, selectSituationCards } from "./selectors";
 
 const DIR = join(import.meta.dirname, "..", "..", "fixtures", "sample");
 const raw = () => Object.fromEntries(FILE_NAMES.map((n) => [n, JSON.parse(readFileSync(join(DIR, n), "utf8"))])) as any;
@@ -114,5 +114,15 @@ describe("상황 카드", () => {
     expect(z!.basePerMin).toBeNull();
     expect(less[0]).toBe(z); // 가장 큰 감소
     for (const c of [...more, ...less, ...unsure]) expect(key(c.row)).not.toBe(key(none));
+  });
+  it("사용 순위에 없는 기술은 기술별 화면으로 보내지 않는다", () => {
+    const r = raw();
+    const u = r["usage.json"].usage;
+    const gone = u.findIndex((x: any) => x.player_key === "knee");
+    const key = u[gone].move_key;
+    u.splice(gone, 1);
+    const d = data(r);
+    expect(hasMoveDetail(d, "knee", key)).toBe(false);
+    expect(hasMoveDetail(d, "knee", u.find((x: any) => x.player_key === "knee").move_key)).toBe(true);
   });
 });
