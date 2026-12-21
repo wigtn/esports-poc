@@ -19,6 +19,7 @@ export function selectDataStatus(d: AnalysisData) {
     // 화면 표시용: '0.3-real' 같은 영어 꼬리를 떼고 v를 붙인다(비교에는 version을 쓴다)
     versionText: `v${d.meta.data_version.replace(/^v/i, "").replace(/-[a-z]+$/i, "")}`,
     isSample: d.meta.is_sample,
+    notice: d.meta.notice,
     generatedText: `${get("month")}/${get("day")} ${get("hour")}:${get("minute")}`,
     pendingCount: pending.length,
     pendingNames: pending.map((x) => x.name),
@@ -139,7 +140,8 @@ export function selectHomeSummary(d: AnalysisData) {
         count: u.count,
         lowSample: u.low_sample,
       }));
-      const topRow = selectTopSituations(d, p.player_key)[0];
+      // 홈의 "더 자주 쓰는 상황"은 평소보다 늘어난 행(lift > 1)만 고른다
+      const topRow = selectTopSituations(d, p.player_key).find((r) => (r.lift ?? 0) > 1);
       const topSituation = topRow
         ? (() => {
             const { dimName, bucketLabel: bl } = bucketLabel(d, topRow.dimension, topRow.bucket, p.player_key);

@@ -169,6 +169,9 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
       </div>
     );
 
+  if (player.data_note && !data.situational.rows.some((r) => r.player_key === playerKey))
+    return <p className="state-msg">{player.data_note}</p>;
+
   const prepNames = dims.filter((d) => !d.available).map((d) => d.name);
   if (!dims.some((d) => d.available))
     return <p className="state-msg">상황별 분석은 준비 중입니다. 분석 데이터가 들어오면 이 자리에 표가 나옵니다.</p>;
@@ -191,8 +194,9 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
     <div className={`sit${pick ? " has-pick" : ""}`}>
       <h1 className="vh">{player.name} {player.character_name} 상황별 분석</h1>
       <div className="sit-main">
-      <p className={`sit-status num${status.isSample ? " sample" : ""}`}>
+      <p className={`sit-status num${status.isSample || status.notice ? " sample" : ""}`}>
         {status.isSample && <b>샘플 데이터 · 실제 선수 기록이 아닙니다</b>}
+        {status.notice && <b>{status.notice}</b>}
         <span>데이터 {status.versionText} · {status.generatedText} 만듦</span>
       </p>
 
