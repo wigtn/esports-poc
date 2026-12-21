@@ -171,6 +171,13 @@ class ReplayToApp(unittest.TestCase):
         self.assertEqual(len(doc["input"]["file_sha256"]), 4)
         self.assertEqual(doc["result"]["core_move_uses"], 4 * 12)
 
+    def test_iso_normalizes_mixed_formats(self):
+        """공백 형식과 T 형식이 섞여도 같은 형식이 되어 날짜순 정렬이 맞다"""
+        a, b = r2a.iso("2026-11-25 15:25:28"), r2a.iso("2026-11-25T09:00:00")
+        self.assertEqual(a, "2026-11-25T15:25:28")
+        self.assertLess(b, a)
+        self.assertEqual(r2a.iso(datetime(2026, 11, 25, 1, 2, 3)), "2026-11-25T01:02:03")
+
     def test_keys_do_not_depend_on_order(self):
         """기본 키가 겹치는 두 표기는 처리 순서를 바꿔도 같은 키를 받는다"""
         a = r2a.build_keys(["d/f+1", "d,f+1", "b+1"])

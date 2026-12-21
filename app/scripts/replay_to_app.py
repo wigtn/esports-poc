@@ -98,8 +98,16 @@ def key_of(cmd: str) -> str:
 
 
 def iso(v):
-    """엑셀 날짜 셀(datetime)과 문자열을 모두 ISO 문자열로 맞춘다"""
-    return v.isoformat() if isinstance(v, datetime) else (None if v is None else str(v))
+    """엑셀 날짜 셀(datetime)과 문자열을 모두 같은 ISO 형식으로 맞춘다.
+    파일마다 "2026-11-25 15:25:28"과 "2026-11-26T18:24:52"가 섞여 있어, 맞추지 않으면 날짜순 정렬이 틀어진다"""
+    if v is None:
+        return None
+    if isinstance(v, datetime):
+        return v.isoformat()
+    try:
+        return datetime.fromisoformat(str(v).strip()).isoformat()
+    except ValueError:
+        return str(v)
 
 
 def check_paths(replays, out, summary, inputs, frames, overwrite_summary):
