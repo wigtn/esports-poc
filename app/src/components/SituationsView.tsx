@@ -17,11 +17,13 @@ import {
   fmtClock,
   moveOf,
   selectClipContext,
+  hasMoveDetail,
   selectDataStatus,
   selectDimensions,
   selectLiftStep,
   selectMoveRank,
-  selectTopSituations,
+  selectSituationCards,
+  type SituationCard,
 } from "@/data/selectors";
 
 export function SituationsView({ playerKey }: { playerKey: string }) {
@@ -45,6 +47,55 @@ const sceneClips = (d: AnalysisData, playerKey: string, p: Pick) =>
     .filter((c) => c.player_key === playerKey && c.move_key === p.move && c.context[p.dim] === p.bucket)
     .sort((a, b) => Number(b.reviewed) - Number(a.reviewed) || a.move_start_sec - b.move_start_sec);
 
+/** 고른 칸이 카드·참고 목록에 있으면 표를 펼치지 않는다 */
+function isCurCard(cards: ReturnType<typeof selectSituationCards>, p: Pick) {
+  return [...cards.more, ...cards.less, ...cards.unsure].some((c) => c.row.move_key === p.move && c.row.dimension === p.dim && c.row.bucket === p.bucket);
+}
+
+/** 상황 카드 하나: 기술(커맨드·이름·판정) → 문장 → 배수 → 평소/이 상황 막대 → 근거·대응·장면 */
+function SitCard({ card, rank, cur, count, play }: { card: SituationCard; rank?: number; cur: boolean; count: number; play: () => void }) {
+  const { row, move } = card;
+  const up = row.lift > 1;
+  const max = Math.max(card.basePerMin ?? 0, row.per_min ?? 0) || 1;
+  const counter = move?.counter_summary ?? move?.counter_label;
+  return (
+    <li className={`scard${up ? "" : " less"}${cur ? " cur" : ""}`}>
+      <p className="sc-k">
+        <span>{card.dimName}</span>
+        <span>{card.bucketLabel}</span>
+        {rank && <b className="sc-rank num">{rank}</b>}
+      </p>
+      <div className="sc-move">
+        <Cmd withText>{card.command}</Cmd>
+        <span className={move?.name ? "sc-name" : "sc-name none"}>{move?.name ?? "이름 확인 중"}</span>
+        {move?.hit_level && <span className="sc-lv">{move.hit_level}</span>}
+      </div>
+      <p className="sc-say">
+        {card.dimName} <u>{card.bucketLabel}</u>일 때 평소보다 <b>{up ? "자주" : "덜"}</b> 씁니다
+      </p>
+      <p className="sc-big num">
+        <b>{row.lift.toFixed(1)}배</b>
+        {row.lift_ci && <span>범위 {row.lift_ci[0].toFixed(1)}~{row.lift_ci[1].toFixed(1)}배</span>}
+      </p>
+      {card.basePerMin != null && row.per_min != null && (
+        <dl className="sc-cmp num">
+          <dt>평소</dt>
+          <dd><i className="base" style={{ width: `${(card.basePerMin / max) * 100}%` }} /></dd>
+          <dd className="v">분당 {card.basePerMin.toFixed(2)}회</dd>
+          <dt>이 상황</dt>
+          <dd><i className="this" style={{ width: `${(row.per_min / max) * 100}%` }} /></dd>
+          <dd className="v">분당 {row.per_min.toFixed(2)}회</dd>
+        </dl>
+      )}
+      <p className="sc-foot">
+        <span className="num">{row.n}회 관측</span>
+        {counter && <span className="sc-ans"><em>대응</em>{counter}</span>}
+        {count > 0 && <button className="linkbtn" type="button" onClick={play}>영상 장면 {count}개 재생</button>}
+      </p>
+    </li>
+  );
+}
+
 function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) {
   const router = useRouter();
   const q = useSearchParams();
@@ -64,7 +115,19 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
   const rawPick: Pick | null = q.get("move") && q.get("dim") && q.get("bucket") ? { move: q.get("move")!, dim: q.get("dim")!, bucket: q.get("bucket")! } : null;
   const pickDim = rawPick ? dims.find((d) => d.key === rawPick.dim && d.available) : undefined;
   const pick: Pick | null =
-    rawPick && pickDim && rank.some((r) => r.usage.move_key === rawPick.move) && bucketsFor(pickDim, playerKey).some((b) => b.key === rawPick.bucket) ? rawPick : null;
+    rawPick && pickDim && rowIndex.has(`${rawPick.move}|${rawPick.dim}|${rawPick.bucket}`) && bucketsFor(pickDim, playerKey).some((b) => b.key === rawPick.bucket) ? rawPick : null;
+  // 주소의 칸 값은 사용 순위가 아니라 그 기술·상황 행이 있는지로 받는다(카드·참고 목록의 재생 단추와 같은 조건)
+
+  // 카드: 믿을 만한 차이만 문장으로(더 자주 / 덜), 아래에 확실하지 않은 것 참고 목록
+  const cards = useMemo(() => selectSituationCards(data, playerKey), [data, playerKey]);
+  // 전체 표 펼침은 장면 선택과 따로 기억한다
+  // - 처음 들어올 때 ?focus=(기술별 화면에서 넘어옴)나 카드에 없는 칸이 주소에 있으면 펼친 채 시작
+  // - 들어온 뒤에는 카드에 없는 칸을 고를 때만 펼친다. 판을 닫으며 붙는 ?focus=로는 펼치지 않고, 접지도 않는다
+  const pickOffCard = !!(pick && !isCurCard(cards, pick));
+  const [tableOpen, setTableOpen] = useState(() => !!q.get("focus") || pickOffCard);
+  useEffect(() => {
+    if (pickOffCard) setTableOpen(true);
+  }, [pickOffCard, pick?.move, pick?.dim, pick?.bucket]);
 
   // 판을 연 칸: 닫으면 초점을 그 칸으로 돌려준다(키보드로 표를 이어서 볼 수 있게)
   const opener = useRef<HTMLElement | null>(null);
@@ -110,13 +173,12 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
   if (!dims.some((d) => d.available))
     return <p className="state-msg">상황별 분석은 준비 중입니다. 분석 데이터가 들어오면 이 자리에 표가 나옵니다.</p>;
 
-  // 위 3칸: 세 화면(상대 요약·기술별·상황별)이 같은 규칙 selectTopSituations로 고른다. 데이터에 요약 문장이 있으면 글만 그것으로
-  const summaries = selectTopSituations(data, playerKey).slice(0, 3).map((r) => {
-    const given = data.situational.summary.find((s) => s.player_key === playerKey && s.move_key === r.move_key && s.dimension === r.dimension && s.bucket === r.bucket);
-    const { dimName, bucketLabel: bl } = bucketLabel(data, r.dimension, r.bucket, playerKey);
-    const cmd = moveOf(data, playerKey, r.move_key)?.command ?? r.move_key;
-    return { text: given?.text ?? `${dimName} ${bl}일 때 ${cmd}을 평소의 ${r.lift?.toFixed(1)}배`, pick: { move: r.move_key, dim: r.dimension, bucket: r.bucket } };
-  });
+  const status = selectDataStatus(data);
+  const isCur = (r: SituationCard["row"]) => !!(pick && r.move_key === pick.move && r.dimension === pick.dim && r.bucket === pick.bucket);
+  const playOf = (r: SituationCard["row"]) => {
+    const p = { move: r.move_key, dim: r.dimension, bucket: r.bucket };
+    return { count: sceneClips(data, playerKey, p).length, play: () => choose(p) };
+  };
 
   const steps = data.meta.display.lift_steps;
   const scenes = pick ? sceneClips(data, playerKey, pick) : [];
@@ -129,31 +191,58 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
     <div className={`sit${pick ? " has-pick" : ""}`}>
       <h1 className="vh">{player.name} {player.character_name} 상황별 분석</h1>
       <div className="sit-main">
-      {summaries.length > 0 && (
-        <section className="sit-top" aria-labelledby="t-top">
-          <h2 id="t-top" className="sect-h">이 선수가 더 자주 쓰는 상황</h2>
-          <ol className="tops">
-            {summaries.map((s, i) => {
-              const row = s.pick ? rowIndex.get(`${s.pick.move}|${s.pick.dim}|${s.pick.bucket}`) : undefined;
-              const count = s.pick ? sceneClips(data, playerKey, s.pick).length : 0;
-              const on = !!(s.pick && pick && s.pick.move === pick.move && s.pick.dim === pick.dim && s.pick.bucket === pick.bucket);
-              return (
-                <li key={i} className={on ? "cur" : undefined}>
-                  <span className="tops-n num">{i + 1}</span>
-                  <p className="tops-text">{s.text}</p>
-                  <p className="tops-meta num">
-                    {row && <>{row.n}회 사용{row.lift_ci && ` · ${row.lift_ci[0].toFixed(1)}~${row.lift_ci[1].toFixed(1)}배 사이`}</>}
-                    {s.pick && count > 0 && (
-                      <button className="linkbtn" type="button" onClick={() => choose(s.pick!)}>영상 장면 {count}개 재생</button>
-                    )}
-                  </p>
-                </li>
-              );
-            })}
+      <p className={`sit-status num${status.isSample ? " sample" : ""}`}>
+        {status.isSample && <b>샘플 데이터 · 실제 선수 기록이 아닙니다</b>}
+        <span>데이터 {status.versionText} · {status.generatedText} 만듦</span>
+      </p>
+
+      <section className="sit-cards" aria-labelledby="t-more">
+        <h2 id="t-more" className="sect-h">더 자주 쓰는 상황 <span className="thin num">{cards.more.length}개</span></h2>
+        {cards.more.length > 0 ? (
+          <ol className="scards">
+            {cards.more.map((c, i) => <SitCard key={`${c.row.move_key}|${c.row.dimension}|${c.row.bucket}`} card={c} rank={i + 1} cur={isCur(c.row)} {...playOf(c.row)} />)}
+          </ol>
+        ) : (
+          <p className="none">평소보다 확실히 더 쓰는 상황은 아직 없습니다.</p>
+        )}
+      </section>
+
+      {cards.less.length > 0 && (
+        <section className="sit-cards" aria-labelledby="t-less">
+          <h2 id="t-less" className="sect-h">덜 쓰는 상황 <span className="thin num">{cards.less.length}개</span></h2>
+          <ol className="scards">
+            {cards.less.map((c) => <SitCard key={`${c.row.move_key}|${c.row.dimension}|${c.row.bucket}`} card={c} cur={isCur(c.row)} {...playOf(c.row)} />)}
           </ol>
         </section>
       )}
 
+      {cards.unsure.length > 0 && (
+        <section className="sit-ref" aria-labelledby="t-ref">
+          <h2 id="t-ref" className="sect-h">참고: 차이가 있어 보이지만 확실하지 않음</h2>
+          <div className="scroll sref-wrap">
+          <table className="sref num">
+            <tbody>
+              {cards.unsure.map((c) => {
+                const { count, play } = playOf(c.row);
+                return (
+                  <tr key={`${c.row.move_key}|${c.row.dimension}|${c.row.bucket}`} className={isCur(c.row) ? "cur" : undefined}>
+                    <th scope="row"><Cmd withText>{c.command}</Cmd>{c.move?.name && <span className="sr-name">{c.move.name}</span>}</th>
+                    <td>{c.dimName} · {c.bucketLabel}</td>
+                    <td className="r"><b>{c.row.lift.toFixed(1)}배</b></td>
+                    <td className="r sub">{c.row.lift_ci ? `${c.row.lift_ci[0].toFixed(1)}~${c.row.lift_ci[1].toFixed(1)}배` : ""}</td>
+                    <td className="r sub">{c.row.n}회</td>
+                    <td className="r">{count > 0 && <button className="linkbtn" type="button" onClick={play}>장면 {count}개</button>}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+          </div>
+        </section>
+      )}
+
+      <details className="sit-all" open={tableOpen} onToggle={(e) => setTableOpen(e.currentTarget.open)}>
+      <summary>전체 표 보기 <span className="thin">기술 × 상황, 칸마다 평소 대비 배수</span></summary>
       <section className="sit-table" aria-labelledby="t-matrix">
           <div className="tbl-h">
             <h2 id="t-matrix">기술 × 상황</h2>
@@ -217,6 +306,7 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
           </div>
           <p className="tbl-foot">{(() => { const st = selectDataStatus(data); return `데이터 ${st.versionText}${st.isSample ? " · 샘플" : ""} · ${st.generatedText} 만듦 · `; })()}기술 {rank.length}개{prepNames.length > 0 && ` · 준비 중인 상황(${prepNames.join(", ")})은 데이터가 들어오면 열이 생깁니다.`}</p>
         </section>
+      </details>
       </div>
 
         {pick && (
@@ -228,7 +318,9 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
                 <p>{pickLabel?.dimName} {pickLabel?.bucketLabel} · 장면 <span className="num">{scenes.length}</span>개</p>
               </div>
               {pickMove && <AnswerStrip data={data} move={pickMove} />}
-              <Link className="linkbtn sp-more" href={`/players/${playerKey}?move=${encodeURIComponent(pick.move)}`}>이 기술 자세히 보기</Link>
+              {hasMoveDetail(data, playerKey, pick.move) && (
+                <Link className="linkbtn sp-more" href={`/players/${playerKey}?move=${encodeURIComponent(pick.move)}`}>이 기술 자세히 보기</Link>
+              )}
               {scene ? (
                 <>
                   <div className="sp-vid">

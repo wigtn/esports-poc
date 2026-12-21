@@ -48,6 +48,11 @@ const counters = [
   ["뒤로 빠지기", null, "뒤로", "해당 없음", "backdash", "뒤로 빠지기", null],
 ];
 
+// 기술 이름: 엔지니어 리플레이 자료(브라이언 기술표)에 있는 것만. 없는 기술은 이름을 비워 둔다
+const moveNames = {
+  bryan: { "f+3": "Knee Strike", "b+1": "Chopping Elbow", "d+4": "Low Kick", "3+4": "Middle Side Kick" },
+};
+
 const moves = [];
 const usage = [];
 const patterns = [];
@@ -63,6 +68,7 @@ for (const p of players) {
       player_key: p.player_key,
       move_key,
       command: cmd,
+      ...(moveNames[p.character_key]?.[cmd] ? { name: moveNames[p.character_key][cmd] } : {}),
       is_main: main,
       hit_level: pick(["중단", "하단", "상단", "중단, 중단"]),
       startup: `i${12 + Math.floor(rnd() * 10)}`,

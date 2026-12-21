@@ -65,6 +65,57 @@ export function selectTopSituations(d: AnalysisData, playerKey: string, moveKey?
     .sort((a, b) => (b.lift ?? 0) - (a.lift ?? 0) || b.n - a.n);
 }
 
+/** 배수 크기: 2배와 0.5배를 같은 크기로 본다. 0배(전혀 안 씀)는 가장 큰 감소로 */
+const liftSize = (lift: number) => (lift > 0 ? Math.abs(Math.log(lift)) : Number.MAX_VALUE);
+
+type LiftRow = SituationRow & { lift: number };
+
+export type SituationCard = {
+  row: LiftRow;
+  move: Move | undefined;
+  command: string;
+  dimName: string;
+  bucketLabel: string;
+  /** 평소(전체) 분당 사용. 이 상황의 per_min을 배수로 나눠 구한다. 값이 없거나 0배면 null */
+  basePerMin: number | null;
+};
+
+/**
+ * 상황별 분석 카드(03 화면). 제공 중인 차원만 쓴다.
+ * - more / less: 믿을 만한 차이(highlight)만, 배수가 큰 순(2배와 0.5배를 같은 크기로). 0배는 less
+ * - 배수 값이 없는 칸(null)은 어디에도 넣지 않는다
+ * - unsure: 색 단계에는 들지만 확실하지 않은 칸(표본 적음 제외), 배수가 큰 순
+ */
+export function selectSituationCards(d: AnalysisData, playerKey: string, unsureLimit = 8) {
+  const steps = d.meta.display.lift_steps;
+  const toCard = (r: LiftRow): SituationCard => {
+    const move = moveOf(d, playerKey, r.move_key);
+    const { dimName, bucketLabel: bl } = bucketLabel(d, r.dimension, r.bucket, playerKey);
+    return {
+      row: r,
+      move,
+      command: move?.command ?? r.move_key,
+      dimName,
+      bucketLabel: bl,
+      basePerMin: r.per_min != null && r.lift > 0 ? r.per_min / r.lift : null,
+    };
+  };
+  const rows = d.situational.rows.filter(
+    (r): r is LiftRow => r.player_key === playerKey && r.lift != null && d.meta.features[r.dimension] === true,
+  );
+  const bySize = (a: LiftRow, b: LiftRow) => liftSize(b.lift) - liftSize(a.lift) || b.n - a.n;
+  const sure = rows.filter((r) => r.highlight);
+  return {
+    more: sure.filter((r) => r.lift > 1).sort(bySize).map(toCard),
+    less: sure.filter((r) => r.lift < 1).sort(bySize).map(toCard),
+    unsure: rows
+      .filter((r) => !r.highlight && !r.low_sample && selectLiftStep(r.lift, steps) !== 0)
+      .sort(bySize)
+      .slice(0, unsureLimit)
+      .map(toCard),
+  };
+}
+
 export function bucketLabel(d: AnalysisData, dimKey: string, bucketKey: string, playerKey: string) {
   const dim = d.meta.dimensions.find((x) => x.key === dimKey);
   const b = dim ? bucketsFor(dim, playerKey).find((x) => x.key === bucketKey) : undefined;
@@ -148,6 +199,10 @@ export function clipPlayback(d: AnalysisData, clip: AnalysisData["clips"][number
     offset: off,
   };
 }
+
+/** 기술별 분석 화면(/players/[선수]?move=)이 그 기술을 열 수 있는지. 사용 순위에 있는 기술만 연다 */
+export const hasMoveDetail = (d: AnalysisData, playerKey: string, moveKey: string) =>
+  d.usage.some((u) => u.player_key === playerKey && u.move_key === moveKey);
 
 /** 순위 목록 줄 (FR-002) */
 export function selectMoveRank(d: AnalysisData, playerKey: string) {
