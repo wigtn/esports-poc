@@ -114,7 +114,18 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
   const rawPick: Pick | null = q.get("move") && q.get("dim") && q.get("bucket") ? { move: q.get("move")!, dim: q.get("dim")!, bucket: q.get("bucket")! } : null;
   const pickDim = rawPick ? dims.find((d) => d.key === rawPick.dim && d.available) : undefined;
   const pick: Pick | null =
-    rawPick && pickDim && rank.some((r) => r.usage.move_key === rawPick.move) && bucketsFor(pickDim, playerKey).some((b) => b.key === rawPick.bucket) ? rawPick : null;
+    rawPick && pickDim && rowIndex.has(`${rawPick.move}|${rawPick.dim}|${rawPick.bucket}`) && bucketsFor(pickDim, playerKey).some((b) => b.key === rawPick.bucket) ? rawPick : null;
+  // 주소의 칸 값은 사용 순위가 아니라 그 기술·상황 행이 있는지로 받는다(카드·참고 목록의 재생 단추와 같은 조건)
+
+  // 카드: 믿을 만한 차이만 문장으로(더 자주 / 덜), 아래에 확실하지 않은 것 참고 목록
+  const cards = useMemo(() => selectSituationCards(data, playerKey), [data, playerKey]);
+  // 전체 표 펼침은 장면 선택과 따로 기억한다: 카드에 없는 칸을 고르거나 ?focus=로 들어오면 펼치고, 판을 닫아도 접지 않는다
+  const focusKey = q.get("focus");
+  const needTable = !!focusKey || !!(pick && !isCurCard(cards, pick));
+  const [tableOpen, setTableOpen] = useState(needTable);
+  useEffect(() => {
+    if (needTable) setTableOpen(true);
+  }, [needTable, focusKey, pick?.move, pick?.dim, pick?.bucket]);
 
   // 판을 연 칸: 닫으면 초점을 그 칸으로 돌려준다(키보드로 표를 이어서 볼 수 있게)
   const opener = useRef<HTMLElement | null>(null);
@@ -160,8 +171,7 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
   if (!dims.some((d) => d.available))
     return <p className="state-msg">상황별 분석은 준비 중입니다. 분석 데이터가 들어오면 이 자리에 표가 나옵니다.</p>;
 
-  // 카드: 믿을 만한 차이만 문장으로(더 자주 / 덜), 아래에 확실하지 않은 것 참고 목록
-  const cards = selectSituationCards(data, playerKey);
+  const status = selectDataStatus(data);
   const isCur = (r: SituationCard["row"]) => !!(pick && r.move_key === pick.move && r.dimension === pick.dim && r.bucket === pick.bucket);
   const playOf = (r: SituationCard["row"]) => {
     const p = { move: r.move_key, dim: r.dimension, bucket: r.bucket };
@@ -179,6 +189,11 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
     <div className={`sit${pick ? " has-pick" : ""}`}>
       <h1 className="vh">{player.name} {player.character_name} 상황별 분석</h1>
       <div className="sit-main">
+      <p className={`sit-status num${status.isSample ? " sample" : ""}`}>
+        {status.isSample && <b>샘플 데이터 · 실제 선수 기록이 아닙니다</b>}
+        <span>데이터 {status.versionText} · {status.generatedText} 만듦</span>
+      </p>
+
       <section className="sit-cards" aria-labelledby="t-more">
         <h2 id="t-more" className="sect-h">더 자주 쓰는 상황 <span className="thin num">{cards.more.length}개</span></h2>
         {cards.more.length > 0 ? (
@@ -202,6 +217,7 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
       {cards.unsure.length > 0 && (
         <section className="sit-ref" aria-labelledby="t-ref">
           <h2 id="t-ref" className="sect-h">참고: 차이가 있어 보이지만 확실하지 않음</h2>
+          <div className="scroll sref-wrap">
           <table className="sref num">
             <tbody>
               {cards.unsure.map((c) => {
@@ -219,10 +235,11 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
               })}
             </tbody>
           </table>
+          </div>
         </section>
       )}
 
-      <details className="sit-all" open={!!(pick && !isCurCard(cards, pick)) || undefined}>
+      <details className="sit-all" open={tableOpen} onToggle={(e) => setTableOpen(e.currentTarget.open)}>
       <summary>전체 표 보기 <span className="thin">기술 × 상황, 칸마다 평소 대비 배수</span></summary>
       <section className="sit-table" aria-labelledby="t-matrix">
           <div className="tbl-h">

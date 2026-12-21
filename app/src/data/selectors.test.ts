@@ -99,4 +99,20 @@ describe("상황 카드", () => {
     expect(c.basePerMin).toBeCloseTo(c.row.per_min! / c.row.lift);
     expect(c.command).toBe(d.moves.find((m) => m.player_key === "knee" && m.move_key === c.row.move_key)!.command);
   });
+  it("0배는 '덜 쓰는 상황'에 넣고 평소 분당 사용은 계산하지 않는다, 값 없음(null)은 어디에도 없다", () => {
+    const r = raw();
+    const rows = r["situational.json"].rows;
+    const zero = rows.find((x: any) => x.player_key === "knee" && x.dimension === "timer");
+    Object.assign(zero, { lift: 0, per_min: 0, highlight: true, low_sample: false });
+    const none = rows.find((x: any) => x.player_key === "knee" && x.dimension === "hp_diff" && x !== zero);
+    Object.assign(none, { lift: null, highlight: true });
+    const d = data(r);
+    const { more, less, unsure } = selectSituationCards(d, "knee");
+    const key = (x: any) => `${x.move_key}|${x.dimension}|${x.bucket}`;
+    const z = less.find((c) => key(c.row) === key(zero));
+    expect(z).toBeDefined();
+    expect(z!.basePerMin).toBeNull();
+    expect(less[0]).toBe(z); // 가장 큰 감소
+    for (const c of [...more, ...less, ...unsure]) expect(key(c.row)).not.toBe(key(none));
+  });
 });

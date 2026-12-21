@@ -65,8 +65,8 @@ export function selectTopSituations(d: AnalysisData, playerKey: string, moveKey?
     .sort((a, b) => (b.lift ?? 0) - (a.lift ?? 0) || b.n - a.n);
 }
 
-/** 배수 크기: 2배와 0.5배를 같은 크기로 본다 */
-const liftSize = (lift: number) => Math.abs(Math.log(lift));
+/** 배수 크기: 2배와 0.5배를 같은 크기로 본다. 0배(전혀 안 씀)는 가장 큰 감소로 */
+const liftSize = (lift: number) => (lift > 0 ? Math.abs(Math.log(lift)) : Number.MAX_VALUE);
 
 type LiftRow = SituationRow & { lift: number };
 
@@ -76,13 +76,14 @@ export type SituationCard = {
   command: string;
   dimName: string;
   bucketLabel: string;
-  /** 평소(전체) 분당 사용. 이 상황의 per_min을 배수로 나눠 구한다. 값이 없으면 null */
+  /** 평소(전체) 분당 사용. 이 상황의 per_min을 배수로 나눠 구한다. 값이 없거나 0배면 null */
   basePerMin: number | null;
 };
 
 /**
  * 상황별 분석 카드(03 화면). 제공 중인 차원만 쓴다.
- * - more / less: 믿을 만한 차이(highlight)만, 배수가 큰 순(2배와 0.5배를 같은 크기로)
+ * - more / less: 믿을 만한 차이(highlight)만, 배수가 큰 순(2배와 0.5배를 같은 크기로). 0배는 less
+ * - 배수 값이 없는 칸(null)은 어디에도 넣지 않는다
  * - unsure: 색 단계에는 들지만 확실하지 않은 칸(표본 적음 제외), 배수가 큰 순
  */
 export function selectSituationCards(d: AnalysisData, playerKey: string, unsureLimit = 8) {
@@ -100,7 +101,7 @@ export function selectSituationCards(d: AnalysisData, playerKey: string, unsureL
     };
   };
   const rows = d.situational.rows.filter(
-    (r): r is LiftRow => r.player_key === playerKey && r.lift != null && r.lift > 0 && d.meta.features[r.dimension] === true,
+    (r): r is LiftRow => r.player_key === playerKey && r.lift != null && d.meta.features[r.dimension] === true,
   );
   const bySize = (a: LiftRow, b: LiftRow) => liftSize(b.lift) - liftSize(a.lift) || b.n - a.n;
   const sure = rows.filter((r) => r.highlight);

@@ -515,11 +515,15 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--ink); width: 1
 .sc-foot .linkbtn { margin-left: auto; }
 .sref { border-top: 2px solid var(--ink); font-size: 14px; }
 .sref th, .sref td { padding: 8px; border-bottom: 1px solid var(--rule); text-align: left; font-weight: 400; vertical-align: middle; }
-.sref th { padding-left: 0; white-space: nowrap; }
+.sref-wrap { margin: 0 calc(-1 * var(--gutter)); padding: 0 var(--gutter); }
+.sref { min-width: 560px; }
+.sref th { padding-left: 0; min-width: 140px; }
 .sref th .cmdv { font-size: 15px; }
-.sref .sr-name { margin-left: 8px; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.sref .sr-name { display: block; font-size: 13px; font-weight: 600; color: var(--ink-2); overflow-wrap: anywhere; }
 .sref .r { text-align: right; white-space: nowrap; }
 .sref tr.cur { background: var(--tint); }
+.sit-status { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 13px; color: var(--ink-3); }
+.sit-status.sample b { padding: 2px 8px; background: var(--tint); color: var(--cmd-ink); font-weight: 700; box-shadow: inset 3px 0 0 var(--cmd); }
 .sit-all { border-top: 1px solid var(--rule-2); padding-top: 4px; }
 .sit-all > summary { display: flex; align-items: center; gap: 8px; min-height: 48px; cursor: pointer; font-size: 15px; font-weight: 800; list-style: none; }
 .sit-all > summary::-webkit-details-marker { display: none; }
