@@ -160,6 +160,7 @@ export function AppBar() {
             {st ? (
               <>
                 <div><dt>데이터</dt><dd>{st.versionText}{st.isSample && " · 샘플"}</dd></div>
+                {st.notice && <div><dt>안내</dt><dd>{st.notice}</dd></div>}
                 <div><dt>만든 시각</dt><dd>{st.generatedText}</dd></div>
                 <div><dt>준비 중</dt><dd>{st.pendingCount > 0 ? `${st.pendingCount}개 (${st.pendingNames.join(", ")})` : "없음"}</dd></div>
               </>
