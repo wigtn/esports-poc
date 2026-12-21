@@ -21,6 +21,7 @@
 import argparse
 import glob
 import hashlib
+import io
 import json
 import math
 import os
@@ -56,13 +57,13 @@ COMMAND_LABEL = {"u+4": "u+4 / uf+4"}
 
 LEVEL = {"상": "상단", "중": "중단", "하": "하단"}
 
-_KEYS: dict = {}  # 커맨드 → 키. 서로 다른 커맨드가 같은 키를 받지 않게 한다
+FILE_NAMES = ["meta.json", "players.json", "videos.json", "clips.json", "moves.json", "usage.json", "patterns.json", "situational.json"]
+
+_KEYS: dict = {}  # 커맨드 → 키. build_keys가 채운다
 
 
-def key_of(cmd: str) -> str:
-    """커맨드 → 키. 대문자 방향(누르고 있기)은 'h'를 붙여 소문자와 구분한다 (f+4 → f4, F+4 → fh4)"""
-    if cmd in _KEYS:
-        return _KEYS[cmd]
+def base_key(cmd: str) -> str:
+    """커맨드 표기만으로 정하는 기본 키. 대문자 방향(누르고 있기)은 'h'를 붙인다 (f+4 → f4, F+4 → fh4)"""
     out = []
     for ch in cmd.replace(" ", ""):
         if ch.isalpha() and ch.isupper():
@@ -71,14 +72,52 @@ def key_of(cmd: str) -> str:
             continue
         elif ch in ",/":
             out.append("_")
-        else:
+        elif ch.isascii() and (ch.isalnum() or ch in "_-"):
             out.append(ch.lower())
-    base = "".join(out).strip("_") or "move"
-    k, n = base, 2
-    while k in _KEYS.values():
-        k, n = f"{base}-{n}", n + 1
-    _KEYS[cmd] = k
-    return k
+        else:
+            out.append("-")
+    k = "".join(out).strip("_-") or "move"
+    return k[:50]
+
+
+def build_keys(commands) -> dict:
+    """커맨드 → 키. 기본 키가 겹치는 커맨드는 모두 표기의 해시를 붙인다.
+    처리 순서와 상관없이 같은 표기는 늘 같은 키를 받는다 (메모가 키로 기술에 붙기 때문)"""
+    groups = defaultdict(set)
+    for c in set(commands):
+        groups[base_key(c)].add(c)
+    keys = {}
+    for b, cs in groups.items():
+        for c in cs:
+            keys[c] = b if len(cs) == 1 else f"{b}-{hashlib.sha1(c.encode()).hexdigest()[:6]}"
+    return keys
+
+
+def key_of(cmd: str) -> str:
+    return _KEYS[cmd]
+
+
+def iso(v):
+    """엑셀 날짜 셀(datetime)과 문자열을 모두 ISO 문자열로 맞춘다"""
+    return v.isoformat() if isinstance(v, datetime) else (None if v is None else str(v))
+
+
+def check_paths(replays, out, summary, inputs, frames, overwrite_summary):
+    """변환 전에 경로 충돌을 막는다. 문제가 있으면 아무 파일도 쓰지 않고 멈춘다"""
+    rp = os.path.realpath
+    out_r, rep_r, sum_r = rp(out), rp(replays), rp(summary)
+    if out_r == rep_r:
+        raise SystemExit("출력 폴더가 리플레이 폴더와 같습니다. 다른 폴더를 주세요.")
+    protected = {rp(f) for f in inputs} | ({rp(frames)} if frames else set())
+    outputs = {rp(os.path.join(out, n)) for n in FILE_NAMES}
+    if outputs & protected:
+        raise SystemExit("출력 파일이 입력 파일과 겹칩니다.")
+    if sum_r in protected or sum_r in outputs:
+        raise SystemExit(f"요약 경로가 입력이나 출력 파일과 겹칩니다: {summary}")
+    if os.path.dirname(sum_r) == out_r:
+        raise SystemExit("요약 파일은 업로드 폴더(출력 폴더) 밖에 둡니다.")
+    if os.path.exists(summary) and not overwrite_summary:
+        raise SystemExit(f"요약 파일이 이미 있습니다: {summary} (덮어쓰려면 --overwrite-summary)")
 
 
 def same_direction(lift, la, lb):
@@ -110,7 +149,11 @@ def git_revision():
 
 
 def load(f):
-    wb = openpyxl.load_workbook(f, read_only=True, data_only=True)
+    """파일을 한 번 읽어 그 바이트로 해시와 파싱을 함께 한다 (요약의 해시가 실제로 처리한 내용을 가리키게)"""
+    with open(f, "rb") as fh:
+        raw = fh.read()
+    digest = hashlib.sha256(raw).hexdigest()
+    wb = openpyxl.load_workbook(io.BytesIO(raw), read_only=True, data_only=True)
 
     def rows(name):
         it = wb[name].iter_rows(values_only=True)
@@ -119,6 +162,7 @@ def load(f):
 
     out = {n: rows(n) for n in ["videos", "move_detect", "rounds", "positions", "inputs"]}
     out["mapping"] = rows("primary_component_mapping") if "primary_component_mapping" in wb.sheetnames else []
+    out["sha256"] = digest
     return out
 
 
@@ -153,15 +197,31 @@ def main():
     ap.add_argument("--frames", default=None)
     ap.add_argument("--version", default="0.1-replay", help="데이터 버전. 다시 변환해 올릴 때는 새 값을 준다 (같은 버전은 업로드가 거부된다)")
     ap.add_argument("--summary", default=None, help="변환 요약 JSON 경로 (기본: <출력 폴더>.summary.json)")
+    ap.add_argument("--overwrite-summary", action="store_true", help="이미 있는 요약 파일을 덮어쓴다")
     a = ap.parse_args()
 
+    inputs = sorted(glob.glob(os.path.join(a.replays, "*.xlsx")))
+    summary_path = a.summary or os.path.normpath(a.out) + ".summary.json"
+    check_paths(a.replays, a.out, summary_path, inputs, a.frames, a.overwrite_summary)
+
     games = []
-    for f in sorted(glob.glob(os.path.join(a.replays, "*.xlsx"))):
+    for f in inputs:
         g = load(f)
-        games.append((g["videos"][0]["game_result_time_kst"], g))
+        games.append((iso(g["videos"][0]["game_result_time_kst"]) or "", g))
     games.sort(key=lambda x: x[0])
     ng = len(games)
     half = ng // 2
+    processed_hashes = sorted(g["sha256"] for _, g in games)
+
+    # 키는 모든 커맨드를 모은 뒤 표기만으로 정한다
+    all_cmds = set()
+    for _, g in games:
+        for r in g["move_detect"]:
+            mid = str(r["move_id"])
+            if "후속" not in mid:
+                all_cmds.add(MERGE.get(mid, mid))
+    _KEYS.clear()
+    _KEYS.update(build_keys(all_cmds))
 
     names = {}  # 커맨드 → 기술 이름 (파일 기술표)
     frames, events, rounds_total = [], [], 0
@@ -403,11 +463,10 @@ def main():
     low = sum(r["low_sample"] for r in rows)
 
     # 변환 요약: 어떤 코드·입력·설정으로 만들었는지. 업로드 폴더와 섞이지 않게 옆에 둔다 (원자료 내용은 넣지 않는다)
-    inputs = sorted(glob.glob(os.path.join(a.replays, "*.xlsx")))
-    in_hashes = [sha256_file(f) for f in inputs]
     summary_doc = dict(
         script=dict(path="app/scripts/replay_to_app.py", git_revision=git_revision(), sha256=sha256_file(__file__)),
-        input=dict(files=len(inputs), combined_sha256=hashlib.sha256("".join(sorted(in_hashes)).encode()).hexdigest(),
+        # 해시는 실제로 읽어 집계한 바이트에서 낸 값이다 (변환 뒤에 다시 열거하지 않는다)
+        input=dict(files=ng, combined_sha256=hashlib.sha256("".join(processed_hashes).encode()).hexdigest(), file_sha256=processed_hashes,
                    first_game=games[0][0] if games else None, last_game=games[-1][0] if games else None,
                    frames_table_sha256=sha256_file(a.frames) if a.frames else None),
         settings=dict(data_version=a.version, target=TARGET, fps=FPS, prev_window_frames=PREV_WIN, next_window_frames=NEXT_WIN,
@@ -417,8 +476,7 @@ def main():
                     situational_rows=len(rows), low_sample_rows=low, highlight_rows=hl, features=meta["features"]),
         output_sha256=out_hash,
     )
-    summary_path = a.summary or os.path.normpath(a.out) + ".summary.json"
-    with open(summary_path, "w", encoding="utf-8") as fh:
+    with open(summary_path, "w" if a.overwrite_summary else "x", encoding="utf-8") as fh:
         json.dump(summary_doc, fh, ensure_ascii=False, indent=1)
     dist = f"{q1:.1f}/{q2:.1f}" if has_distance else "없음"
     print(f"경기 {ng} · 라운드 {rounds_total} · 주축 기술 {sum(counts.values())}회 · 기술 {len(moves)}개 · 상황 칸 {len(rows)}(표본 적음 {low}, 믿을 만한 차이 {hl}) · 거리 구분 {dist}")

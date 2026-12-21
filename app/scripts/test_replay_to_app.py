@@ -3,9 +3,11 @@ replay_to_app.py 시험. 실제 선수 데이터 없이 가짜 리플레이 엑�
 
   python3 scripts/test_replay_to_app.py      (app 폴더에서, openpyxl 필요)
 
-만든 출력 폴더는 TEST_KEEP_OUT=<폴더>를 주면 남는다. 그 폴더로 앱 업로드 검사도 돌릴 수 있다:
-  REAL_DATA_DIR=<폴더> npx vitest run src/data/selectors.test.ts
+만든 출력 폴더는 TEST_KEEP_OUT=<새 폴더>를 주면 <새 폴더>/<시험 이름>에 남는다. 이미 있는 경로는 거부하고 건드리지 않는다.
+그 폴더로 앱 업로드 검사도 돌릴 수 있다:
+  REAL_DATA_DIR=<새 폴더>/test_no_distance_values npx vitest run src/data/selectors.test.ts
 """
+import hashlib
 import importlib.util
 import json
 import os
@@ -14,6 +16,8 @@ import subprocess
 import sys
 import tempfile
 import unittest
+
+from datetime import datetime
 
 import openpyxl
 
@@ -59,6 +63,23 @@ def run(replays, out, extra=()):
     return {n: json.load(open(os.path.join(out, n), encoding="utf-8")) for n in os.listdir(out) if n.endswith(".json")}
 
 
+KEEP = os.environ.get("TEST_KEEP_OUT")
+
+
+def setUpModule():
+    # 남길 경로는 새 경로만 받는다. 이미 있으면 내용을 지우지 않고 시험을 멈춘다
+    if KEEP and os.path.exists(KEEP):
+        raise RuntimeError(f"TEST_KEEP_OUT 경로가 이미 있습니다. 새 경로를 주세요: {KEEP}")
+
+
+def sha(path):
+    return hashlib.sha256(open(path, "rb").read()).hexdigest()
+
+
+def run_raw(replays, out, extra=()):
+    return subprocess.run([sys.executable, SCRIPT, "--replays", replays, "--out", out, *extra], capture_output=True, text=True)
+
+
 class ReplayToApp(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
@@ -66,16 +87,18 @@ class ReplayToApp(unittest.TestCase):
         os.makedirs(self.rep)
 
     def tearDown(self):
-        keep = os.environ.get("TEST_KEEP_OUT")
-        if keep and os.path.isdir(os.path.join(self.tmp, "out")):
-            shutil.rmtree(keep, ignore_errors=True)
-            shutil.copytree(os.path.join(self.tmp, "out"), keep)
+        out = os.path.join(self.tmp, "out")
+        if KEEP and os.path.isdir(out):
+            dest = os.path.join(KEEP, self._testMethodName)
+            if not os.path.exists(dest):  # 새 경로에만 복사한다
+                shutil.copytree(out, dest)
         shutil.rmtree(self.tmp, ignore_errors=True)
 
-    def games(self, with_distance):
+    def games(self, with_distance, as_datetime=False):
         mv = [(rn, at, c) for rn in (1, 2, 3) for at, c in [(100, "f+4"), (700, "F+4"), (1300, "f+4"), (1900, "d+4")]]
         for gi in range(4):
-            make_game(os.path.join(self.rep, f"g{gi}.xlsx"), f"2026-11-2{gi}T10:00:00", mv, with_distance)
+            when = datetime(2026, 11, 20 + gi, 10, 0, 0) if as_datetime else f"2026-11-2{gi}T10:00:00"
+            make_game(os.path.join(self.rep, f"g{gi}.xlsx"), when, mv, with_distance)
 
     def test_no_distance_values(self):
         """위치 값이 없어도 변환이 끝나고 거리만 제공하지 않는다"""
@@ -100,9 +123,10 @@ class ReplayToApp(unittest.TestCase):
         used = {r["move_key"] for r in out["situational.json"]["rows"]} | {p["move_key"] for p in out["patterns.json"]["patterns"]}
         self.assertTrue(used <= set(keys))
 
-    def test_key_of(self):
-        self.assertEqual(r2a.key_of("df+2,3"), "df2_3")
-        self.assertNotEqual(r2a.key_of("f+4"), r2a.key_of("F+4"))
+    def test_base_key(self):
+        self.assertEqual(r2a.base_key("df+2,3"), "df2_3")
+        self.assertEqual(r2a.base_key("f+4"), "f4")
+        self.assertEqual(r2a.base_key("F+4"), "fh4")
 
     def test_same_direction(self):
         """감소는 두 절반 모두 1 미만일 때만. 1.0과 0.4는 같은 방향이 아니다"""
@@ -111,6 +135,51 @@ class ReplayToApp(unittest.TestCase):
         self.assertFalse(r2a.same_direction(1.5, 1.0, 2.0))
         self.assertTrue(r2a.same_direction(1.5, 1.2, 2.0))
         self.assertFalse(r2a.same_direction(1.5, None, 2.0))
+
+
+    def test_summary_path_conflicts_keep_files(self):
+        """요약 경로가 입력·기존 파일과 겹치거나 출력 폴더가 입력 폴더면 아무것도 쓰지 않고 멈춘다"""
+        self.games(with_distance=True)
+        inp = os.path.join(self.rep, "g0.xlsx")
+        before = sha(inp)
+        out = os.path.join(self.tmp, "out")
+        r = run_raw(self.rep, out, ["--summary", inp])
+        self.assertNotEqual(r.returncode, 0)
+        self.assertEqual(sha(inp), before)
+        self.assertFalse(os.path.exists(out))
+        r = run_raw(self.rep, out, ["--summary", os.path.join(out, "meta.json")])
+        self.assertNotEqual(r.returncode, 0)
+        self.assertFalse(os.path.exists(out))
+        existing = os.path.join(self.tmp, "old.summary.json")
+        open(existing, "w").write("keep")
+        r = run_raw(self.rep, out, ["--summary", existing])
+        self.assertNotEqual(r.returncode, 0)
+        self.assertEqual(open(existing).read(), "keep")
+        self.assertFalse(os.path.exists(out))
+        r = run_raw(self.rep, self.rep)
+        self.assertNotEqual(r.returncode, 0)
+        self.assertEqual(sorted(os.listdir(self.rep)), ["g0.xlsx", "g1.xlsx", "g2.xlsx", "g3.xlsx"])
+
+    def test_datetime_cells_in_summary(self):
+        """경기 시각이 엑셀 날짜 셀이어도 요약이 JSON으로 쓰이고 ISO 문자열로 남는다"""
+        self.games(with_distance=True, as_datetime=True)
+        out = os.path.join(self.tmp, "out")
+        run(self.rep, out)
+        doc = json.load(open(out + ".summary.json", encoding="utf-8"))
+        self.assertEqual(doc["input"]["first_game"], "2026-11-20T10:00:00")
+        self.assertEqual(doc["input"]["files"], 4)
+        self.assertEqual(len(doc["input"]["file_sha256"]), 4)
+        self.assertEqual(doc["result"]["core_move_uses"], 4 * 12)
+
+    def test_keys_do_not_depend_on_order(self):
+        """기본 키가 겹치는 두 표기는 처리 순서를 바꿔도 같은 키를 받는다"""
+        a = r2a.build_keys(["d/f+1", "d,f+1", "b+1"])
+        b = r2a.build_keys(["b+1", "d,f+1", "d/f+1"])
+        self.assertEqual(a, b)
+        self.assertNotEqual(a["d/f+1"], a["d,f+1"])
+        self.assertEqual(a["b+1"], "b1")
+        for k in a.values():
+            self.assertRegex(k, r"^[a-z0-9][a-z0-9_-]*$")
 
 
 if __name__ == "__main__":
