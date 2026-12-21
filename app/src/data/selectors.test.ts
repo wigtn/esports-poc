@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { FILE_NAMES } from "./schema";
 import { validateFiles } from "./validate";
-import { clipPlayback, selectHomeSummary, hasMoveDetail, selectLiftStep, selectSituationCards } from "./selectors";
+import { clipPlayback, selectDataStatus, selectHomeSummary, hasMoveDetail, selectLiftStep, selectSituationCards } from "./selectors";
 
 const DIR = join(import.meta.dirname, "..", "..", "fixtures", "sample");
 const raw = () => Object.fromEntries(FILE_NAMES.map((n) => [n, JSON.parse(readFileSync(join(DIR, n), "utf8"))])) as any;
@@ -124,5 +124,34 @@ describe("상황 카드", () => {
     const d = data(r);
     expect(hasMoveDetail(d, "knee", key)).toBe(false);
     expect(hasMoveDetail(d, "knee", u.find((x: any) => x.player_key === "knee").move_key)).toBe(true);
+  });
+});
+
+describe("확인 전 안내와 데이터 부족 사유", () => {
+  it("meta.notice가 있으면 상태에 실린다", () => {
+    const r = raw();
+    r["meta.json"].notice = "엔지니어 확인 전 · 리플레이 49경기에서 직접 계산한 값입니다";
+    expect(selectDataStatus(data(r)).notice).toBe("엔지니어 확인 전 · 리플레이 49경기에서 직접 계산한 값입니다");
+  });
+  it("meta.notice가 없으면 null이다", () => {
+    expect(selectDataStatus(data()).notice).toBeNull();
+  });
+  it("선수 data_note를 받고, 없으면 null이다", () => {
+    const r = raw();
+    r["players.json"].players[0].data_note = "리플레이 9경기 · 데이터 부족";
+    const d = data(r);
+    expect(d.players[0].data_note).toBe("리플레이 9경기 · 데이터 부족");
+    expect(d.players[1].data_note).toBeNull();
+  });
+});
+
+// 실제 데이터 폴더를 줄 때만 돈다: REAL_DATA_DIR=<폴더> npx vitest run src/data/selectors.test.ts
+describe.skipIf(!process.env.REAL_DATA_DIR)("변환한 실제 데이터", () => {
+  it("형식·참조 검사를 통과한다", () => {
+    const dir = process.env.REAL_DATA_DIR!;
+    const r = Object.fromEntries(FILE_NAMES.map((n) => [n, JSON.parse(readFileSync(join(dir, n), "utf8"))])) as any;
+    const v = validateFiles(r);
+    expect(v.issues.filter((i) => i.level === "error")).toEqual([]);
+    expect(v.ok).toBe(true);
   });
 });
