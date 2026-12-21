@@ -473,7 +473,6 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--ink); width: 1
 .cmdv-key .off { fill: var(--ink-3); opacity: .28; stroke: none; }
 .cmdv-then { flex: none; width: .5em; height: 2px; margin: 0 .1em; border-radius: 1px; background: var(--ink-3); }
 .cmdv-text { padding: 0 .1em; font-family: var(--mono); font-size: .85em; font-weight: 600; color: var(--ink-2); }
-.cmdv-or { padding: 0 .2em; font-family: var(--mono); font-size: .85em; color: var(--ink-3); }
 .cmdv-raw { margin-left: .5em; font-family: var(--mono); font-size: max(13px, .8em); font-weight: 600; letter-spacing: 0; color: var(--ink-2); }
 
 /* ───── 상황별 분석 ───── */
@@ -626,7 +625,7 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--ink); width: 1
   .legend { display: grid; grid-template-columns: auto auto; justify-content: start; }
   .sit.has-pick .cell { padding: 0 4px; }
   /* 판이 열린 좁은 폭: 줄 머리는 글자 표기만(그림이 두 줄로 꺾여 그 줄만 높아지던 것) */
-  .sit.has-pick .heat th.cmd .cmdv-key, .sit.has-pick .heat th.cmd .cmdv-then, .sit.has-pick .heat th.cmd .cmdv-text, .sit.has-pick .heat th.cmd .cmdv-or { display: none; }
+  .sit.has-pick .heat th.cmd .cmdv-key, .sit.has-pick .heat th.cmd .cmdv-then, .sit.has-pick .heat th.cmd .cmdv-text { display: none; }
   .sit.has-pick .heat th.cmd .cmdv-raw { margin: 0; font-size: 13px; color: var(--ink); }
 }
 .spanel .cp-ctrl .btn { padding: 0 12px; }
@@ -644,7 +643,6 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--ink); width: 1
 /* ───── 상대 요약(홈) ───── */
 .home { max-width: 1240px; margin: 0 auto; display: grid; gap: 16px; }
 .home-meta { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 13px; color: var(--ink-3); }
-.home-meta .notice { padding: 2px 8px; background: var(--tint); color: var(--cmd-ink); font-weight: 700; box-shadow: inset 3px 0 0 var(--cmd); }
 .sum { text-align: left; border-top: 2px solid var(--ink); }
 .sum thead th { padding: 12px 16px 12px 0; font-size: 13px; font-weight: 700; color: var(--ink); white-space: nowrap; border-bottom: 1px solid var(--rule); }
 .sum thead th .thin { font-weight: 400; margin-left: 4px; }

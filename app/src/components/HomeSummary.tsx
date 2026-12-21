@@ -33,7 +33,6 @@ export function HomeSummary() {
         <p className="home-meta num">
           {summary.totals && <span>영상 {summary.totals.videos} · 경기 {summary.totals.matches} · 라운드 {summary.totals.rounds} 기준</span>}
           <span>데이터 {status.versionText}{status.isSample && " · 샘플"} · {status.generatedText} 만듦</span>
-          {status.notice && <b className="notice">{status.notice}</b>}
           {status.pendingNames.length > 0 && <span>준비 중인 상황: {status.pendingNames.join(", ")}</span>}
         </p>
       )}
@@ -111,7 +110,7 @@ export function HomeSummary() {
                       ))}
                     </ol>
                   ) : (
-                    <div className="none">{r.player.data_note ?? "기술 분석 전"}</div>
+                    <div className="none">기술 분석 전</div>
                   )}
                 </td>
                 <td data-l="더 자주 쓰는 상황">
@@ -126,7 +125,7 @@ export function HomeSummary() {
                       </span>
                     </Link>
                   ) : (
-                    <div className="none">{r.hasSituational ? "평소와 뚜렷한 차이 없음" : r.player.data_note ? "데이터 부족" : "준비 중"}</div>
+                    <div className="none">{r.hasSituational ? "평소와 뚜렷한 차이 없음" : "준비 중"}</div>
                   )}
                 </td>
               </tr>
