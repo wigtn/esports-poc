@@ -82,7 +82,7 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
     );
   }
 
-  if (!rank.length) return <p className="state-msg">{player.data_note ?? "이 선수의 기술 분석이 아직 없습니다."}</p>;
+  if (!rank.length) return <p className="state-msg">이 선수의 기술 분석이 아직 없습니다.</p>;
 
   const move = moveOf(data, playerKey, moveKey!);
   // 모두 그리고, 넓은 화면에서 접힌 줄만 CSS로 숨긴다(세로 화면의 가로 기술 줄은 늘 전체)
@@ -140,7 +140,7 @@ function Loaded({ data, playerKey }: { data: AnalysisData; playerKey: string }) 
           <br />
           <span className="ci-key" aria-hidden="true" /> 막대 양끝 = 있을 만한 범위 <span className="nw">· 짧을수록 확실</span>
           <br />
-          {(() => { const st = selectDataStatus(data); return `데이터 ${st.versionText}${st.isSample ? " · 샘플" : ""} · ${st.generatedText} 만듦${st.notice ? ` · ${st.notice}` : ""}`; })()}
+          {(() => { const st = selectDataStatus(data); return `데이터 ${st.versionText}${st.isSample ? " · 샘플" : ""} · ${st.generatedText} 만듦`; })()}
         </p>
       </section>
 

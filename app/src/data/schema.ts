@@ -59,8 +59,6 @@ export const Meta = z.object({
   /** 분석 쪽이 만든 시각. 시간대가 있어야 한다 (예: 2026-11-20T14:02:00+09:00) */
   generated_at: z.iso.datetime({ offset: true }),
   is_sample: z.boolean(),
-  /** 데이터 전체에 붙는 안내 한 줄. 예: "엔지니어 확인 전 · 리플레이 49경기에서 직접 계산한 값입니다" */
-  notice: opt(Text),
   time_base: z.enum(["source", "youtube"]),
   self: z.object({ player_name: Text, character_key: Key, character_name: Text }),
   totals: opt(z.object({ videos: Count, matches: Count, rounds: Count })),
@@ -84,8 +82,6 @@ export const Player = z.object({
   videos: Count,
   matches: Count,
   rounds: Count,
-  /** 분석이 없는 선수의 사유. 예: "리플레이 9경기 · 데이터 부족". 화면은 "기술 분석 전" 자리에 이 문구를 보인다 */
-  data_note: opt(Text),
 });
 export const PlayersFile = z.object({ players: z.array(Player) });
 
